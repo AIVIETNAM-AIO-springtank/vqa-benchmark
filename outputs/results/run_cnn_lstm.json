@@ -1,0 +1,23 @@
+{
+  "run": "cnn_lstm",
+  "seed": 59,
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "best_epoch": 5,
+  "epochs_run": 10,
+  "best_val_v_acc": 57.8,
+  "train_seconds": 102.8,
+  "smoke": false,
+  "num_classes": 70,
+  "train_rows": 4996,
+  "params_total": 27602182,
+  "params_trainable": 4094150,
+  "checkpoint_mb": 55.4,
+  "batch_size": 32,
+  "max_epochs": 20,
+  "patience": 5,
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "timm": "1.0.31",
+  "transformers": "5.23.0"
+}

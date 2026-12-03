@@ -1,0 +1,6 @@
+run,params_millions,trainable_millions,checkpoint_mb,best_epoch,train_minutes,val_v_acc,val_low,val_high,test_v_acc,test_low,test_high,cpu_median_ms,cuda_median_ms
+mlp,77.73,77.73,155.5,11,1.8,9.8,7.94,11.85,7.6,5.81,9.56,14.77,3.42
+cnn_lstm,27.6,4.09,55.4,5,1.7,57.93,54.93,60.96,58.67,55.6,61.69,48.51,14.32
+vit_bert,196.04,196.04,392.2,6,11.1,60.6,57.66,63.52,61.67,58.73,64.7,154.54,20.7
+vit_bert_attn,197.88,197.88,395.9,6,11.3,61.2,58.19,64.18,63.17,60.27,66.14,153.22,21.67
+vit_bert__question_only,196.04,196.04,392.2,7,6.1,40.37,37.44,43.41,39.5,36.51,42.45,,

@@ -1,0 +1,1001 @@
+row_id,pred1,prob1,pred2,prob2,pred3,prob3,pred4,prob4,pred5,prob5
+0,giraffe,0.506126,elephant,0.342462,cat,0.058019,sheep,0.041789,dog,0.022899
+1,surfing,0.974643,standing,0.024567,skateboarding,0.000303,eating,0.000112,skiing,8.8e-05
+2,wii,0.999896,phone,6.2e-05,living room,1.8e-05,laptop,1.2e-05,skateboarding,4e-06
+3,broccoli,0.934122,food,0.04724,eating,0.014239,nothing,0.001377,orange,0.001
+4,standing,0.992137,eating,0.005865,skateboarding,0.000814,skiing,0.000163,food,0.000142
+5,standing,0.89791,eating,0.097715,skateboarding,0.001452,black and white,0.000994,skiing,0.00038
+6,apple,0.947175,orange,0.031108,none,0.013458,wood,0.001413,purple,0.00103
+7,dog,0.999965,cat,1.8e-05,horse,9e-06,elephant,6e-06,none,1e-06
+8,no,0.963692,yes,0.018069,woman,0.004411,white,0.003079,table,0.00161
+9,nothing,0.551537,none,0.179759,stop,0.114709,black and white,0.058702,dog,0.015194
+10,hat,0.745727,grass,0.074262,none,0.067221,sunny,0.034874,wood,0.031691
+11,dog,0.463748,none,0.126041,cat,0.077349,food,0.057034,0,0.037844
+12,cake,0.329588,food,0.323214,pizza,0.284401,woman,0.043402,nothing,0.00336
+13,2,0.158141,1,0.156949,0,0.132536,10,0.12393,6,0.089854
+14,snowboarding,0.836962,skiing,0.161275,surfing,0.000898,snow,0.00048,standing,0.000171
+15,stop,0.987741,nothing,0.008496,surfboard,0.001051,eating,0.000399,hat,0.000301
+16,orange,0.720175,blue,0.098518,black,0.05877,gray,0.047733,silver,0.040432
+17,8,0.478513,4,0.117437,5,0.081664,6,0.063546,7,0.062055
+18,purple,0.318024,pink,0.228311,black,0.127385,white,0.074085,brown,0.061239
+19,purple,0.444666,blue,0.164234,brown,0.11093,pink,0.083795,silver,0.042073
+20,4,0.175121,9,0.17268,0,0.154714,8,0.133372,10,0.097577
+21,yellow,0.40599,black and white,0.280261,black,0.068047,orange,0.065889,red,0.047135
+22,wii,0.947811,woman,0.02202,laptop,0.015554,phone,0.005767,living room,0.00298
+23,12,0.553062,10,0.137466,5,0.068568,1,0.045576,6,0.039752
+24,sheep,0.976789,elephant,0.018022,horse,0.002082,giraffe,0.001654,grass,0.000578
+25,sunny,0.998971,standing,0.001004,woman,1.6e-05,hat,3e-06,man,3e-06
+26,blue,0.436721,gray,0.178313,pink,0.168535,red,0.071817,white,0.03846
+27,skateboard,0.993924,skateboarding,0.005246,phone,0.000231,horse,0.000164,surfboard,0.000121
+28,woman,0.88722,man,0.110077,no,0.001482,standing,0.000425,cake,0.000159
+29,snow,0.912027,surfboard,0.027811,water,0.017472,nothing,0.009425,horse,0.0091
+30,wood,0.999873,grass,3.4e-05,table,3.3e-05,water,2.1e-05,eating,2e-05
+31,broccoli,0.996064,eating,0.002333,food,0.000852,pizza,0.000253,nothing,0.000177
+32,standing,0.90043,skateboarding,0.09248,surfing,0.003804,skiing,0.001843,eating,0.000686
+33,4,0.547516,8,0.21662,9,0.064174,3,0.041922,6,0.031644
+34,broccoli,0.964929,eating,0.016147,nothing,0.008443,orange,0.003478,grass,0.001784
+35,horse,0.999883,sheep,5.3e-05,elephant,4.1e-05,woman,1e-05,dog,7e-06
+36,4,0.412086,0,0.163357,5,0.120041,1,0.078341,8,0.062429
+37,orange,0.398268,gray,0.209693,black,0.146015,blue,0.110649,silver,0.036506
+38,tennis,0.997908,skiing,0.000814,baseball,0.00073,standing,0.000119,cake,8.3e-05
+39,eating,0.514292,broccoli,0.269429,table,0.117475,pizza,0.037842,food,0.019632
+40,gray,0.861756,blue,0.028594,black and white,0.028151,orange,0.023798,black,0.023521
+41,laptop,0.960193,living room,0.028981,cat,0.003509,woman,0.002638,wii,0.001751
+42,horse,0.969677,grass,0.026583,standing,0.001709,skateboard,0.000505,elephant,0.000403
+43,horse,0.785929,hat,0.085466,nothing,0.061199,woman,0.030773,snow,0.012051
+44,living room,0.995153,kitchen,0.00418,bathroom,0.000492,wii,4.5e-05,standing,1.8e-05
+45,silver,0.354292,blue,0.116236,gray,0.108529,black,0.083619,purple,0.070003
+46,red,0.376863,white,0.235605,black,0.140686,orange,0.125618,gray,0.029837
+47,horse,0.997915,black and white,0.001596,sheep,0.000137,grass,6.7e-05,elephant,6.4e-05
+48,blue,0.829422,black,0.057979,red,0.041517,gray,0.028478,white,0.018067
+49,kitchen,0.998417,living room,0.001501,bathroom,5.7e-05,silver,5e-06,standing,4e-06
+50,orange,0.319418,blue,0.150671,gray,0.11861,black,0.097757,silver,0.081758
+51,grass,0.366152,snow,0.345989,surfboard,0.121454,horse,0.110801,nothing,0.022865
+52,blue,0.613692,black,0.130854,silver,0.08567,gray,0.055733,white,0.048021
+53,broccoli,0.993172,orange,0.00281,apple,0.001247,nothing,0.000912,white,0.000647
+54,bathroom,0.986851,kitchen,0.012332,living room,0.000309,surfing,0.000295,standing,5.1e-05
+55,woman,0.946391,man,0.051503,no,0.001148,standing,0.000435,sunny,0.000313
+56,kitchen,0.987706,living room,0.009427,bathroom,0.000994,pizza,0.000837,food,0.000314
+57,elephant,0.999479,horse,0.000177,water,8.7e-05,giraffe,8.5e-05,sheep,6.7e-05
+58,pizza,0.567225,cake,0.391356,food,0.020651,table,0.008492,nothing,0.003617
+59,dog,0.50287,horse,0.466443,elephant,0.010155,cat,0.009998,black and white,0.003109
+60,skateboarding,0.999974,standing,1.2e-05,skateboard,7e-06,surfing,4e-06,snowboarding,2e-06
+61,black and white,0.341205,black,0.188431,brown,0.140167,white,0.100075,green,0.047876
+62,purple,0.95494,brown,0.012439,blue,0.005734,gray,0.004644,orange,0.004042
+63,cake,0.874932,food,0.081123,pizza,0.030671,orange,0.002618,none,0.002248
+64,purple,0.209275,blue,0.168013,yellow,0.155681,white,0.140698,orange,0.084245
+65,0,0.209643,1,0.172111,6,0.09927,4,0.097758,10,0.077899
+66,eating,0.245846,giraffe,0.212347,standing,0.175698,skateboarding,0.068536,food,0.05214
+67,woman,0.402317,man,0.376101,elephant,0.116056,no,0.042115,right,0.032799
+68,sunny,0.999826,standing,8.7e-05,grass,4e-05,hat,2.1e-05,wood,5e-06
+69,2,0.178156,3,0.172844,1,0.139223,8,0.127136,4,0.104528
+70,horse,0.702907,woman,0.184532,surfboard,0.021154,dog,0.018523,water,0.017198
+71,grass,0.91409,snow,0.036036,eating,0.014847,sheep,0.009076,wood,0.006165
+72,skateboarding,0.992422,standing,0.007046,surfing,0.000255,snowboarding,0.000138,skateboard,7.3e-05
+73,surfboard,0.988326,elephant,0.002795,man,0.00229,skateboard,0.001869,horse,0.001069
+74,laptop,0.831143,cat,0.096565,nothing,0.024879,food,0.016933,table,0.005144
+75,giraffe,0.7076,elephant,0.284902,sheep,0.003391,horse,0.002866,none,0.000225
+76,left,0.921974,right,0.045768,none,0.026879,water,0.000955,apple,0.000862
+77,woman,0.923836,man,0.058086,no,0.0086,black and white,0.003634,dog,0.002248
+78,wii,0.999956,living room,2.9e-05,phone,5e-06,laptop,5e-06,woman,3e-06
+79,dog,0.883272,woman,0.104467,man,0.010693,none,0.000592,horse,0.000288
+80,8,0.286921,0,0.250501,4,0.220743,1,0.060289,5,0.055108
+81,4,0.324567,10,0.129136,9,0.128758,0,0.081445,3,0.079947
+82,water,0.444296,food,0.278305,man,0.069683,nothing,0.058793,laptop,0.041286
+83,laptop,0.992218,apple,0.006317,wood,0.000537,grass,0.000323,nothing,0.000186
+84,skiing,0.995371,snowboarding,0.004205,eating,0.000156,standing,0.000116,snow,4.4e-05
+85,9,0.410807,12,0.324183,6,0.087808,10,0.051218,8,0.04916
+86,10,0.271169,4,0.174291,0,0.097375,6,0.070034,9,0.066242
+87,1,0.266874,0,0.134586,4,0.107275,8,0.104178,5,0.057196
+88,skateboard,0.520128,hat,0.46898,skateboarding,0.007276,nothing,0.001079,none,0.001054
+89,4,0.149623,7,0.14463,0,0.135768,12,0.110541,5,0.092257
+90,eating,0.827833,table,0.027083,brown,0.024659,food,0.024563,orange,0.021092
+91,8,0.254994,10,0.139614,6,0.121469,4,0.11566,9,0.114347
+92,horse,0.319064,table,0.19504,wood,0.189779,standing,0.098072,grass,0.07819
+93,pink,0.658464,brown,0.068359,black,0.064943,purple,0.054607,white,0.045028
+94,surfboard,0.983236,woman,0.003539,water,0.003222,phone,0.00263,horse,0.002559
+95,sheep,0.995993,elephant,0.002391,horse,0.001285,dog,0.000234,standing,2.9e-05
+96,eating,0.861594,standing,0.137864,food,0.00016,kitchen,0.000143,pizza,6.5e-05
+97,skiing,0.841061,snowboarding,0.154144,baseball,0.001881,right,0.000491,surfing,0.000472
+98,surfboard,0.881482,none,0.053248,water,0.033847,black and white,0.018117,food,0.002224
+99,black and white,0.317523,gray,0.183007,black,0.123972,pink,0.115618,white,0.063819
+100,pizza,0.999957,cake,2.9e-05,water,5e-06,table,5e-06,food,3e-06
+101,bathroom,0.986168,kitchen,0.007574,living room,0.005585,eating,0.000201,yes,0.000176
+102,food,0.789696,pizza,0.078612,broccoli,0.075012,cake,0.018311,surfboard,0.014887
+103,sheep,0.611511,standing,0.200281,grass,0.04133,eating,0.026685,surfboard,0.017638
+104,wood,0.309873,grass,0.198125,sunny,0.130187,water,0.091241,standing,0.084384
+105,bathroom,0.986709,kitchen,0.012916,surfing,0.000207,living room,6.5e-05,yes,2.1e-05
+106,surfboard,0.994124,skateboard,0.002245,blue,0.000836,water,0.000758,horse,0.000425
+107,elephant,0.999482,horse,0.000477,sheep,2.1e-05,water,1.4e-05,sunny,4e-06
+108,skateboard,0.983844,grass,0.008317,surfboard,0.002265,hat,0.00173,horse,0.000735
+109,orange,0.316531,white,0.211887,green,0.14379,silver,0.134815,yellow,0.089631
+110,laptop,0.944883,food,0.017005,cake,0.015302,woman,0.0074,nothing,0.003316
+111,giraffe,0.994627,horse,0.004137,sheep,0.000336,elephant,0.000271,cat,0.000222
+112,broccoli,0.993716,food,0.005346,pizza,0.000392,eating,0.000225,nothing,0.000153
+113,standing,0.890562,eating,0.107827,skateboarding,0.000303,black and white,0.000291,skiing,0.000281
+114,white,0.388974,black and white,0.233444,blue,0.154572,black,0.051347,purple,0.038683
+115,white,0.320897,pink,0.225119,black,0.122754,blue,0.072729,green,0.068323
+116,standing,0.909055,skateboarding,0.037815,eating,0.034905,skiing,0.00457,none,0.00408
+117,eating,0.92805,table,0.019931,pizza,0.018076,standing,0.015644,food,0.00637
+118,apple,0.973329,none,0.024379,orange,0.001642,laptop,0.000145,wood,0.000102
+119,sunny,0.997397,standing,0.002599,woman,2e-06,hat,1e-06,yes,0.0
+120,woman,0.908969,man,0.089912,no,0.001008,standing,4.1e-05,right,1.7e-05
+121,gray,0.3705,blue,0.229488,black,0.215373,white,0.064983,red,0.053611
+122,stop,0.99835,nothing,0.000914,standing,0.000198,eating,0.000166,sunny,9.2e-05
+123,4,0.18393,8,0.178097,3,0.108815,9,0.083656,1,0.081241
+124,wii,0.998776,living room,0.001084,phone,0.00011,standing,1.4e-05,laptop,5e-06
+125,tennis,0.954698,skateboarding,0.043617,phone,0.000696,baseball,0.000263,frisbee,0.000184
+126,kite,0.754127,woman,0.123288,horse,0.03887,water,0.033705,grass,0.010401
+127,hat,0.682174,nothing,0.256658,none,0.028628,table,0.006961,snow,0.00471
+128,skiing,0.990813,snowboarding,0.007162,standing,0.001659,eating,0.000148,surfing,0.000115
+129,kitchen,0.999812,living room,0.000146,eating,9e-06,right,8e-06,food,7e-06
+130,right,0.971388,left,0.016422,no,0.009158,none,0.001213,yes,0.000455
+131,right,0.593819,left,0.402387,no,0.001929,none,0.000761,bathroom,0.000404
+132,woman,0.910604,man,0.079296,no,0.007191,cake,0.000826,standing,0.000709
+133,4,0.247312,10,0.209942,5,0.156674,12,0.108943,0,0.072696
+134,living room,0.375165,laptop,0.319021,kitchen,0.10418,food,0.06687,apple,0.037074
+135,grass,0.514885,snow,0.230046,horse,0.097028,food,0.066426,sheep,0.06228
+136,elephant,0.999089,horse,0.000596,water,0.000249,grass,5.4e-05,surfboard,9e-06
+137,surfing,0.664787,standing,0.333135,water,0.001039,eating,0.000472,surfboard,0.00023
+138,snowboarding,0.600748,skiing,0.302093,skateboarding,0.073343,standing,0.012102,surfing,0.010053
+139,gray,0.313978,blue,0.280077,brown,0.095292,white,0.068586,orange,0.054748
+140,pizza,0.718709,water,0.174075,elephant,0.050265,food,0.013904,eating,0.012759
+141,woman,0.983743,man,0.013182,no,0.001293,standing,0.000725,black and white,0.000178
+142,skiing,0.979778,snowboarding,0.019748,snow,0.000196,standing,0.000148,eating,5.4e-05
+143,phone,0.999932,skateboard,3e-05,laptop,1.6e-05,woman,7e-06,cake,5e-06
+144,broccoli,0.996944,food,0.002575,pizza,0.000243,apple,4.2e-05,none,3.2e-05
+145,standing,0.558512,eating,0.437772,skiing,0.001634,giraffe,0.001191,skateboarding,0.000425
+146,elephant,0.812465,horse,0.145952,sheep,0.03535,sunny,0.002309,giraffe,0.002054
+147,hat,0.999477,nothing,0.000376,skateboard,0.000123,snow,6e-06,none,4e-06
+148,standing,0.906748,eating,0.081271,yes,0.002183,no,0.001972,skateboarding,0.00186
+149,snowboarding,0.525579,skiing,0.335877,snow,0.135707,right,0.000478,nothing,0.000337
+150,skateboard,0.998819,grass,0.000343,skateboarding,0.000254,surfboard,0.000116,horse,0.000102
+151,red,0.773496,green,0.116155,blue,0.021257,white,0.018796,silver,0.015044
+152,standing,0.291692,none,0.118085,food,0.082759,eating,0.07275,water,0.061023
+153,water,0.696526,table,0.116515,pizza,0.112051,food,0.058359,elephant,0.005001
+154,sheep,0.972692,horse,0.015186,elephant,0.00932,dog,0.000691,standing,0.00053
+155,skateboard,0.650463,phone,0.213664,nothing,0.04527,woman,0.034372,kite,0.013619
+156,brown,0.395684,white,0.219266,black and white,0.095977,silver,0.06071,black,0.052849
+157,phone,0.568366,cat,0.269791,laptop,0.083741,woman,0.034908,nothing,0.01592
+158,table,0.12385,nothing,0.10348,living room,0.092037,water,0.092037,gray,0.08186
+159,4,0.266341,5,0.180149,9,0.105067,8,0.099282,6,0.082509
+160,yes,0.587606,no,0.394139,standing,0.007523,water,0.005408,left,0.002381
+161,apple,0.827631,laptop,0.041854,living room,0.033631,none,0.024509,orange,0.019237
+162,baseball,0.998074,skateboarding,0.001273,standing,0.000574,wii,2.9e-05,frisbee,1.1e-05
+163,food,0.39661,nothing,0.165332,woman,0.082487,kite,0.055814,standing,0.048681
+164,skateboarding,0.846766,snowboarding,0.114095,surfing,0.019644,standing,0.017781,skiing,0.000908
+165,baseball,0.808212,nothing,0.100962,surfboard,0.016006,hat,0.012417,standing,0.010334
+166,skateboarding,0.820794,baseball,0.0435,living room,0.041508,left,0.0268,right,0.019004
+167,standing,0.865631,eating,0.13178,black and white,0.000463,skateboarding,0.00044,skiing,0.000403
+168,black and white,0.971486,yellow,0.01211,black,0.004508,orange,0.003383,red,0.002171
+169,cake,0.190658,laptop,0.143355,nothing,0.138673,surfboard,0.127005,none,0.078552
+170,phone,0.477768,skateboard,0.189302,woman,0.143172,nothing,0.06086,cake,0.022565
+171,sunny,0.971205,standing,0.027071,horse,0.000921,woman,0.00063,hat,6.8e-05
+172,elephant,0.804898,sheep,0.149118,horse,0.042515,sunny,0.001079,giraffe,0.000654
+173,skateboarding,0.999442,standing,0.000426,surfing,4.3e-05,skateboard,4.3e-05,snowboarding,3.8e-05
+174,5,0.255947,10,0.220102,4,0.126024,12,0.104989,skateboarding,0.049159
+175,white,0.36392,pink,0.279726,brown,0.153427,black,0.074665,black and white,0.03646
+176,kite,0.848715,horse,0.040232,woman,0.039376,water,0.021409,nothing,0.013608
+177,cat,0.996828,dog,0.002344,giraffe,0.00024,horse,0.000149,none,0.000145
+178,woman,0.281926,giraffe,0.264328,man,0.188538,no,0.146547,right,0.023877
+179,4,0.642122,0,0.178659,8,0.06492,1,0.022681,3,0.020114
+180,black,0.292709,pink,0.243138,white,0.130397,black and white,0.115751,orange,0.070896
+181,blue,0.34215,red,0.133923,white,0.127152,black,0.084011,orange,0.069989
+182,surfboard,0.776964,dog,0.061634,horse,0.034641,food,0.028384,nothing,0.022718
+183,pink,0.170492,black and white,0.140803,blue,0.11506,black,0.114109,purple,0.084118
+184,4,0.460647,0,0.173312,8,0.097369,10,0.060838,9,0.045811
+185,no,0.94497,yes,0.05373,right,0.000427,woman,0.000231,man,0.000211
+186,eating,0.851783,standing,0.063662,kitchen,0.05424,living room,0.009462,pizza,0.008449
+187,brown,0.936725,black and white,0.013506,pink,0.00921,4,0.006123,none,0.004732
+188,yellow,0.873021,gray,0.021622,blue,0.020372,orange,0.019784,black and white,0.017222
+189,woman,0.967949,man,0.020992,phone,0.006835,no,0.003203,standing,0.000211
+190,5,0.275367,4,0.117512,0,0.106996,3,0.098377,1,0.094979
+191,giraffe,0.999882,cat,6.4e-05,food,1.4e-05,eating,8e-06,elephant,8e-06
+192,8,0.310609,4,0.151379,woman,0.132035,1,0.123311,6,0.081822
+193,blue,0.822944,black,0.120188,red,0.024633,white,0.019147,gray,0.00315
+194,water,0.671088,dog,0.039484,kite,0.029228,standing,0.027457,blue,0.027031
+195,snow,0.909904,horse,0.084418,grass,0.00271,surfboard,0.001295,skateboard,0.000783
+196,phone,0.747921,laptop,0.105974,water,0.083996,food,0.021196,man,0.008497
+197,food,0.305364,apple,0.23689,cat,0.171628,nothing,0.072248,woman,0.035073
+198,blue,0.259118,red,0.225126,green,0.09345,pink,0.083153,black,0.065707
+199,man,0.546829,woman,0.320211,sunny,0.062319,standing,0.042915,no,0.007516
+200,purple,0.433363,green,0.262335,pink,0.144169,red,0.041205,white,0.039947
+201,horse,0.311268,dog,0.294702,grass,0.114957,nothing,0.10345,surfboard,0.036032
+202,baseball,0.959631,frisbee,0.037556,skateboarding,0.001541,tennis,0.000284,standing,0.00021
+203,8,0.204565,4,0.200511,0,0.132013,5,0.097293,7,0.069092
+204,nothing,0.851417,none,0.087318,grass,0.040686,hat,0.004637,dog,0.004255
+205,sheep,0.998656,eating,0.000677,grass,0.000414,elephant,7.3e-05,food,5.9e-05
+206,yellow,0.43432,black,0.303649,blue,0.189001,red,0.041195,pink,0.010487
+207,snowboarding,0.527936,skiing,0.350952,skateboarding,0.08464,standing,0.025688,surfing,0.008521
+208,apple,0.999868,orange,0.000109,wood,1.7e-05,none,4e-06,laptop,1e-06
+209,green,0.390393,black,0.177951,red,0.099529,blue,0.085716,white,0.078504
+210,black and white,0.614865,black,0.184785,orange,0.084441,white,0.044671,brown,0.020512
+211,9,0.56334,12,0.179571,10,0.064342,baseball,0.058355,5,0.052309
+212,yellow,0.647649,gray,0.190838,black and white,0.062916,black,0.031467,brown,0.020516
+213,black and white,0.315979,white,0.208951,gray,0.114636,green,0.090287,brown,0.063898
+214,surfboard,0.353867,water,0.196189,nothing,0.104195,surfing,0.073885,food,0.044639
+215,hat,0.963834,nothing,0.028045,frisbee,0.00315,surfboard,0.001476,grass,0.001119
+216,elephant,0.999954,horse,3.2e-05,sunny,1.1e-05,water,1e-06,sheep,1e-06
+217,laptop,0.998932,phone,0.000455,cat,0.000184,water,0.000169,table,9.6e-05
+218,pink,0.796351,brown,0.09049,purple,0.06099,silver,0.0145,white,0.008968
+219,4,0.361992,0,0.174877,5,0.119577,1,0.074985,10,0.059065
+220,right,0.398697,table,0.390223,left,0.138596,living room,0.058228,no,0.005229
+221,skiing,0.994917,snowboarding,0.004211,standing,0.000386,eating,0.000382,snow,5e-05
+222,horse,0.999727,elephant,0.000171,woman,3.6e-05,sheep,3.4e-05,dog,1.9e-05
+223,bathroom,0.991188,living room,0.007281,kitchen,0.000464,surfing,0.00046,woman,0.000145
+224,skiing,0.505775,snowboarding,0.481202,surfing,0.006153,standing,0.006057,skateboarding,0.000545
+225,skateboarding,0.999059,skateboard,0.000462,standing,0.000355,baseball,5.7e-05,snowboarding,4.4e-05
+226,standing,0.836296,eating,0.160195,skiing,0.001419,giraffe,0.001297,skateboarding,0.000598
+227,phone,0.86611,wii,0.036383,woman,0.033648,man,0.016722,laptop,0.015285
+228,cat,0.736726,horse,0.138022,elephant,0.093756,sheep,0.017309,dog,0.003685
+229,phone,0.497093,skateboard,0.304164,skateboarding,0.052138,nothing,0.02571,woman,0.022956
+230,snowboarding,0.693516,skiing,0.269406,skateboarding,0.022711,standing,0.009654,surfing,0.003985
+231,3,0.159845,10,0.117346,7,0.116433,5,0.106324,9,0.103355
+232,frisbee,0.921156,skateboard,0.027708,nothing,0.023061,kite,0.01332,surfboard,0.003735
+233,skateboard,0.983099,skateboarding,0.016188,surfboard,0.000233,horse,0.000159,gray,6.9e-05
+234,grass,0.934291,giraffe,0.039017,food,0.015161,nothing,0.003643,eating,0.002951
+235,gray,0.459098,pink,0.157531,blue,0.148421,black,0.097432,red,0.041742
+236,skateboard,0.781217,man,0.061489,nothing,0.045874,phone,0.044116,skateboarding,0.016679
+237,4,0.145742,0,0.136411,3,0.136278,5,0.12192,10,0.097394
+238,6,0.206533,0,0.193075,9,0.13691,10,0.111961,4,0.099096
+239,10,0.314652,9,0.274712,5,0.080888,6,0.070967,12,0.062445
+240,skateboarding,0.99652,standing,0.002988,surfing,0.000289,snowboarding,0.000126,skiing,3.6e-05
+241,pink,0.368132,black,0.167558,black and white,0.138809,white,0.074845,green,0.053699
+242,phone,0.766265,woman,0.154126,man,0.027802,dog,0.023874,hat,0.008154
+243,food,0.299552,cake,0.281403,pizza,0.134755,water,0.107646,table,0.060149
+244,table,0.992233,wood,0.004493,water,0.001318,grass,0.000606,eating,0.000498
+245,elephant,0.995957,horse,0.003876,man,4.8e-05,sunny,3.2e-05,sheep,2.7e-05
+246,wii,0.555026,apple,0.187735,none,0.063874,living room,0.048974,wood,0.039198
+247,standing,0.6747,eating,0.323725,black and white,0.000353,skateboarding,0.000285,skiing,0.000224
+248,4,0.427785,9,0.121846,10,0.110025,5,0.079094,0,0.075361
+249,gray,0.258063,purple,0.168582,black and white,0.143669,yellow,0.121752,blue,0.058047
+250,left,0.549002,right,0.449177,none,0.000346,no,0.000289,woman,0.000159
+251,standing,0.52896,eating,0.454658,food,0.006777,living room,0.001889,water,0.001654
+252,nothing,0.489031,dog,0.127821,frisbee,0.087678,grass,0.044869,none,0.043659
+253,dog,0.871132,horse,0.078152,cat,0.042657,none,0.003735,elephant,0.002577
+254,elephant,0.99992,sheep,4.9e-05,horse,1.7e-05,water,5e-06,giraffe,4e-06
+255,black,0.214531,blue,0.185497,gray,0.180106,white,0.101659,green,0.082447
+256,water,0.289864,cake,0.248419,pizza,0.223553,food,0.174785,phone,0.033423
+257,food,0.515108,none,0.132809,water,0.099275,nothing,0.045987,woman,0.031116
+258,snowboarding,0.863018,skiing,0.131639,skateboarding,0.003179,surfing,0.001125,standing,0.000487
+259,standing,0.809971,skateboarding,0.095145,eating,0.060833,surfing,0.022379,skiing,0.007917
+260,white,0.490028,red,0.210849,orange,0.125781,green,0.058608,silver,0.028675
+261,sheep,0.999934,dog,3.6e-05,elephant,4e-06,apple,4e-06,food,4e-06
+262,horse,0.985268,elephant,0.003941,grass,0.003411,dog,0.001728,skateboard,0.001455
+263,10,0.348057,12,0.145004,5,0.139219,4,0.137593,7,0.053272
+264,elephant,0.999706,horse,0.000261,sheep,1.4e-05,sunny,1.3e-05,dog,2e-06
+265,pink,0.713073,green,0.084874,red,0.082584,black,0.06042,blue,0.029332
+266,woman,0.977784,man,0.021453,no,0.000333,kite,0.000214,dog,5.6e-05
+267,snowboarding,0.713856,skiing,0.194017,right,0.045457,snow,0.012139,left,0.006549
+268,woman,0.905424,man,0.091417,no,0.000782,dog,0.000661,standing,0.000638
+269,living room,0.986213,kitchen,0.013661,table,4.7e-05,yes,1.9e-05,right,1.5e-05
+270,standing,0.619993,right,0.229872,left,0.084896,skateboarding,0.027778,skateboard,0.008211
+271,water,0.253579,grass,0.158686,nothing,0.104272,frisbee,0.102455,none,0.069189
+272,skiing,0.903765,snowboarding,0.058973,standing,0.033766,eating,0.001332,surfing,0.001176
+273,cake,0.984251,pizza,0.014843,food,0.000468,broccoli,0.000123,white,5.7e-05
+274,hat,0.228163,nothing,0.199981,orange,0.128489,black and white,0.100951,gray,0.074582
+275,cat,0.945722,dog,0.04896,horse,0.002476,black and white,0.001936,none,0.000399
+276,elephant,0.997523,horse,0.002064,sunny,0.000149,dog,0.000103,sheep,6.5e-05
+277,right,0.55056,left,0.366394,water,0.031152,table,0.016674,kitchen,0.015301
+278,right,0.836174,left,0.14111,woman,0.010557,no,0.003677,man,0.002754
+279,surfing,0.871315,baseball,0.057245,surfboard,0.037396,tennis,0.016084,standing,0.009567
+280,4,0.300757,0,0.139831,2,0.130496,8,0.086839,6,0.072032
+281,apple,0.999368,orange,0.000451,laptop,8e-05,nothing,3.2e-05,phone,2.1e-05
+282,surfboard,0.902569,nothing,0.061933,blue,0.003655,hat,0.003188,woman,0.003114
+283,cake,0.95093,pink,0.023946,pizza,0.014581,food,0.002687,table,0.002635
+284,surfboard,0.880425,surfing,0.039697,horse,0.029732,blue,0.017074,nothing,0.007343
+285,cake,0.915825,pizza,0.072014,food,0.007502,living room,0.001548,kitchen,0.001239
+286,woman,0.850303,man,0.095868,standing,0.019063,no,0.015835,black and white,0.005061
+287,9,0.254877,3,0.222416,1,0.119955,6,0.084585,4,0.073668
+288,gray,0.312246,white,0.135282,silver,0.131184,blue,0.112208,brown,0.100288
+289,1,0.326243,0,0.15358,2,0.093677,4,0.093343,3,0.088108
+290,surfboard,0.974651,horse,0.007246,skateboard,0.007246,nothing,0.00319,snow,0.002645
+291,laptop,0.798823,wood,0.07802,hat,0.059703,apple,0.023108,nothing,0.008874
+292,skiing,0.668457,snowboarding,0.316683,surfing,0.008268,standing,0.003077,skateboarding,0.001541
+293,water,0.523868,cake,0.206355,dog,0.0891,nothing,0.039384,surfboard,0.036853
+294,hat,0.999411,apple,0.000335,nothing,1e-04,none,4.9e-05,grass,2.9e-05
+295,pizza,0.96864,cake,0.015116,nothing,0.007997,food,0.004433,grass,0.001255
+296,pizza,0.833327,food,0.078234,water,0.042287,table,0.028445,cake,0.002929
+297,table,0.940196,living room,0.05281,right,0.001992,left,0.001595,pink,0.000697
+298,stop,0.997,water,0.001858,nothing,0.000834,standing,0.000117,surfboard,7.3e-05
+299,standing,0.651494,skateboarding,0.343984,eating,0.001629,surfing,0.001259,baseball,0.000852
+300,snow,0.992119,skiing,0.003446,nothing,0.001686,skateboard,0.00063,hat,0.000592
+301,snowboarding,0.809002,skiing,0.173723,skateboarding,0.009373,standing,0.005877,surfing,0.001469
+302,wood,0.999432,grass,0.000188,baseball,0.000183,orange,5.2e-05,standing,5e-05
+303,pink,0.947725,brown,0.019535,purple,0.004872,blue,0.003482,none,0.003097
+304,surfing,0.997797,standing,0.001404,surfboard,0.000512,skateboarding,0.000102,baseball,3.7e-05
+305,water,0.426125,elephant,0.251486,horse,0.06371,sheep,0.050399,orange,0.048468
+306,surfing,0.982147,standing,0.01033,skateboarding,0.007017,snowboarding,0.000287,surfboard,0.000118
+307,wii,0.835426,living room,0.117912,food,0.013464,pizza,0.012116,kitchen,0.005071
+308,skiing,0.714016,snowboarding,0.280433,skateboarding,0.001438,tennis,0.001174,surfing,0.000735
+309,dog,0.70329,nothing,0.089676,surfboard,0.066511,horse,0.058126,woman,0.029572
+310,yes,0.59512,no,0.27061,right,0.055085,left,0.024877,water,0.013526
+311,black,0.245241,gray,0.211101,blue,0.13023,orange,0.106187,red,0.070049
+312,skiing,0.986346,standing,0.010915,snowboarding,0.002137,surfing,0.00019,eating,0.000166
+313,apple,0.648983,orange,0.217488,purple,0.021513,red,0.013782,green,0.012998
+314,woman,0.383966,left,0.307322,man,0.122244,right,0.087706,dog,0.013293
+315,living room,0.86109,eating,0.0304,sheep,0.027897,left,0.025203,frisbee,0.025007
+316,10,0.261958,9,0.251339,6,0.095177,7,0.095084,12,0.076626
+317,4,0.28194,9,0.170339,8,0.09705,0,0.076975,6,0.075293
+318,cat,0.998101,dog,0.000834,horse,0.00036,black and white,0.000325,sheep,0.000167
+319,woman,0.421916,cake,0.160768,dog,0.151027,cat,0.077137,phone,0.046422
+320,blue,0.377518,black,0.364299,red,0.079248,white,0.070761,gray,0.020214
+321,pink,0.24885,blue,0.200935,white,0.130114,brown,0.105885,purple,0.094176
+322,skateboarding,0.47992,snowboarding,0.235269,baseball,0.102181,skiing,0.092674,surfing,0.032153
+323,giraffe,0.990057,sheep,0.006015,none,0.001081,dog,0.000828,elephant,0.000418
+324,sunny,0.999411,standing,0.000393,kite,7.3e-05,woman,7.2e-05,hat,1.4e-05
+325,sheep,0.99939,dog,0.000195,elephant,0.000152,horse,8.6e-05,grass,4.7e-05
+326,red,0.246343,blue,0.155556,gray,0.1391,green,0.115304,pink,0.10164
+327,5,0.461539,7,0.101709,9,0.096862,12,0.08967,6,0.059909
+328,broccoli,0.999839,nothing,6.6e-05,grass,2.9e-05,food,2.3e-05,pizza,9e-06
+329,skateboard,0.814826,skateboarding,0.181491,phone,0.001057,gray,0.000704,woman,0.000322
+330,skateboarding,0.721841,phone,0.083478,skateboard,0.08028,standing,0.044076,baseball,0.026216
+331,surfboard,0.996884,phone,0.001461,skateboard,0.000571,surfing,0.000379,nothing,0.000227
+332,apple,0.976491,none,0.008301,orange,0.007226,cat,0.002786,left,0.001194
+333,water,0.309364,woman,0.302493,laptop,0.153596,table,0.058298,food,0.041502
+334,white,0.333225,skiing,0.284467,snow,0.196276,red,0.058588,black,0.051704
+335,10,0.176462,1,0.144306,0,0.118819,4,0.116293,9,0.09157
+336,stop,0.999001,nothing,0.000761,none,7.7e-05,water,3.3e-05,food,1.3e-05
+337,9,0.267951,10,0.196229,12,0.137728,6,0.101678,8,0.078999
+338,10,0.200475,1,0.162468,6,0.122402,9,0.122018,0,0.099533
+339,frisbee,0.995603,surfboard,0.001238,grass,0.001102,nothing,0.000987,kite,0.000648
+340,no,0.772983,yes,0.221518,standing,0.001763,woman,0.001021,man,0.000755
+341,4,0.242223,1,0.220492,3,0.116333,5,0.066609,8,0.062269
+342,silver,0.494512,yellow,0.095585,blue,0.077521,white,0.076282,red,0.06592
+343,bathroom,0.996872,living room,0.002381,surfing,0.000462,kitchen,9.5e-05,yes,2.8e-05
+344,hat,0.997995,nothing,0.001869,skateboard,5e-05,none,1.5e-05,standing,1.2e-05
+345,right,0.672725,left,0.309466,bathroom,0.009953,no,0.004165,none,0.001696
+346,horse,0.999531,elephant,0.000146,dog,9.9e-05,giraffe,7.7e-05,sheep,5.1e-05
+347,yellow,0.817762,silver,0.092109,blue,0.026012,red,0.023783,gray,0.011971
+348,silver,0.625438,blue,0.072206,yellow,0.068279,pink,0.064033,brown,0.052454
+349,surfboard,0.94976,skateboard,0.017109,horse,0.007956,man,0.007864,woman,0.007772
+350,wii,0.999977,living room,2.1e-05,laptop,2e-06,woman,0.0,phone,0.0
+351,gray,0.264701,blue,0.2171,white,0.202656,black,0.202458,red,0.061656
+352,nothing,0.616582,hat,0.294974,surfboard,0.015641,snow,0.014779,cat,0.011156
+353,sheep,0.999523,cat,0.000443,dog,2.2e-05,elephant,6e-06,giraffe,2e-06
+354,horse,0.510183,woman,0.248643,grass,0.066271,man,0.03398,nothing,0.017977
+355,standing,0.964509,eating,0.015666,surfing,0.012369,skateboarding,0.0043,skiing,0.00245
+356,skateboarding,0.982662,skateboard,0.005372,tennis,0.004489,surfing,0.00224,black and white,0.001857
+357,blue,0.312643,yellow,0.234502,pink,0.078108,gray,0.07193,purple,0.061368
+358,none,0.391278,dog,0.24295,woman,0.205385,man,0.071536,nothing,0.024055
+359,wood,0.99701,table,0.000677,food,0.000437,eating,0.000401,grass,0.000321
+360,laptop,0.994636,water,0.004186,cat,0.000269,food,0.000242,nothing,0.000206
+361,green,0.204056,blue,0.148999,brown,0.097098,yellow,0.085605,black,0.071876
+362,skateboarding,0.59862,skateboard,0.343213,surfboard,0.04863,black and white,0.004039,standing,0.000915
+363,sheep,0.999551,elephant,0.000204,water,6.5e-05,snow,6.5e-05,horse,1.8e-05
+364,5,0.194484,9,0.188247,7,0.184854,10,0.157114,8,0.112531
+365,hat,0.999577,skateboard,0.000203,nothing,0.000177,none,1.6e-05,grass,1.5e-05
+366,wood,0.451825,grass,0.264578,water,0.169495,standing,0.045088,nothing,0.024323
+367,laptop,0.993329,phone,0.003618,cat,0.001859,nothing,0.000336,wii,0.000128
+368,sunny,0.996811,standing,0.003166,surfing,9e-06,water,3e-06,dog,2e-06
+369,phone,0.99538,woman,0.002194,laptop,0.000631,wii,0.000571,man,0.000545
+370,dog,0.99689,horse,0.000919,frisbee,0.000522,cat,0.000466,grass,0.000316
+371,hat,0.998011,nothing,0.001786,none,7.8e-05,skateboard,2.3e-05,grass,1.6e-05
+372,cat,0.99993,dog,6.6e-05,laptop,2e-06,horse,1e-06,none,0.0
+373,none,0.117343,7,0.099393,8,0.098716,0,0.097471,2,0.081599
+374,pink,0.923014,brown,0.01992,black,0.015125,white,0.01476,red,0.006992
+375,5,0.187151,10,0.134602,4,0.133489,0,0.123639,6,0.087502
+376,elephant,0.85873,horse,0.088932,water,0.029818,grass,0.018732,sheep,0.000913
+377,skateboarding,0.814644,standing,0.113306,surfing,0.032845,eating,0.01946,baseball,0.009559
+378,wii,0.999611,phone,0.000155,woman,0.000107,laptop,5.4e-05,living room,3.1e-05
+379,laptop,0.435001,nothing,0.150921,wii,0.141777,woman,0.112155,phone,0.074857
+380,no,0.51441,yes,0.460551,standing,0.011663,right,0.007019,left,0.001342
+381,stop,0.910157,black and white,0.011972,standing,0.009657,none,0.007135,left,0.006421
+382,yellow,0.463935,black and white,0.290749,orange,0.070044,black,0.054871,blue,0.023439
+383,black and white,0.21578,purple,0.201228,black,0.118976,white,0.093443,blue,0.092286
+384,table,0.595886,left,0.323503,living room,0.041573,right,0.019145,laptop,0.00721
+385,red,0.230102,blue,0.214957,gray,0.144708,black,0.110492,green,0.108196
+386,baseball,0.999348,frisbee,0.000265,skateboarding,0.000141,standing,0.000101,nothing,2.4e-05
+387,apple,0.207487,cat,0.175405,none,0.140119,black and white,0.122692,laptop,0.086832
+388,8,0.215611,9,0.177465,4,0.127823,1,0.085524,2,0.083952
+389,table,0.756537,living room,0.18391,right,0.025281,left,0.016677,water,0.007089
+390,skateboarding,0.997765,standing,0.00118,surfing,0.000481,tennis,0.000355,skateboard,8.8e-05
+391,black and white,0.68076,green,0.061133,gray,0.059834,yellow,0.041123,black,0.038973
+392,elephant,0.705573,horse,0.18156,sheep,0.096615,dog,0.006704,baseball,0.002202
+393,orange,0.883357,apple,0.110944,black and white,0.001662,red,0.000889,white,0.000859
+394,wood,0.99999,grass,9e-06,apple,1e-06,table,0.0,none,0.0
+395,dog,0.424344,wood,0.127411,none,0.110265,brown,0.085206,orange,0.065586
+396,apple,0.699496,laptop,0.245966,cat,0.029319,orange,0.015816,none,0.002732
+397,elephant,0.95722,cat,0.013694,dog,0.009375,horse,0.007445,giraffe,0.00528
+398,yellow,0.635286,green,0.120002,blue,0.078858,red,0.075689,orange,0.021632
+399,surfboard,0.915186,nothing,0.036827,frisbee,0.012752,kite,0.011498,phone,0.008233
+400,wii,0.999808,living room,0.000102,laptop,5.4e-05,phone,1.5e-05,food,7e-06
+401,0,0.257162,1,0.147388,9,0.115347,3,0.096659,5,0.089395
+402,red,0.346261,yellow,0.176379,blue,0.146939,gray,0.063958,silver,0.063833
+403,kitchen,0.490287,living room,0.358702,bathroom,0.145496,eating,0.001694,right,0.001372
+404,living room,0.999952,kitchen,2.8e-05,wii,1.7e-05,bathroom,1e-06,standing,0.0
+405,gray,0.787335,black and white,0.076973,black,0.036502,brown,0.0311,white,0.02499
+406,laptop,0.516001,nothing,0.275119,wii,0.072191,food,0.06272,cake,0.032349
+407,white,0.375991,black and white,0.134884,green,0.085424,black,0.082999,purple,0.06108
+408,gray,0.660257,black and white,0.150817,white,0.077786,red,0.028784,orange,0.022156
+409,1,0.287123,2,0.201228,4,0.143041,3,0.092084,0,0.068498
+410,laptop,0.959905,water,0.014349,phone,0.011197,food,0.006318,pizza,0.002513
+411,pink,0.605713,brown,0.140863,orange,0.053413,white,0.03572,gray,0.027656
+412,stop,0.867757,standing,0.044968,food,0.02166,eating,0.01415,water,0.013714
+413,baseball,0.596974,standing,0.228977,skateboarding,0.172883,surfing,0.000228,tennis,0.000176
+414,0,0.27042,1,0.224405,4,0.147456,5,0.125696,6,0.045948
+415,surfing,0.881753,skateboarding,0.073107,standing,0.043569,surfboard,0.001234,water,9.3e-05
+416,surfboard,0.785834,nothing,0.060125,water,0.042221,phone,0.022821,woman,0.019292
+417,surfboard,0.362288,pizza,0.267657,water,0.108355,nothing,0.049126,standing,0.041047
+418,baseball,0.91259,orange,0.014769,9,0.013187,nothing,0.012633,standing,0.004909
+419,sunny,0.995079,standing,0.004685,grass,4.5e-05,water,3.7e-05,kite,3.2e-05
+420,kitchen,0.999869,living room,0.000105,food,7e-06,standing,6e-06,eating,5e-06
+421,gray,0.460507,red,0.251722,orange,0.084812,blue,0.082283,white,0.034351
+422,white,0.334892,blue,0.126391,black and white,0.114912,brown,0.113906,black,0.082244
+423,pink,0.611967,brown,0.154202,black,0.086078,red,0.026304,white,0.022499
+424,sunny,0.995551,standing,0.004434,woman,5e-06,yes,3e-06,no,3e-06
+425,kite,0.98937,skateboard,0.003718,woman,0.001682,dog,0.001082,frisbee,0.000929
+426,wii,0.995333,tennis,0.001998,frisbee,0.000412,laptop,0.000389,phone,0.000357
+427,sunny,0.992658,standing,0.007037,wood,0.000119,sheep,4.4e-05,hat,4e-05
+428,1,0.282642,4,0.113221,3,0.104762,0,0.096458,8,0.095183
+429,yellow,0.64679,silver,0.201544,red,0.041611,blue,0.024331,white,0.021598
+430,surfboard,0.713466,grass,0.077133,horse,0.073028,snow,0.053952,skateboard,0.053012
+431,6,0.250243,8,0.242781,4,0.165643,0,0.078092,7,0.076581
+432,sunny,0.993515,standing,0.006024,woman,0.000399,wood,2.5e-05,hat,1.4e-05
+433,surfboard,0.966936,water,0.019685,elephant,0.003786,horse,0.00174,orange,0.001273
+434,wood,0.953924,snow,0.0367,hat,0.007059,grass,0.001268,nothing,0.000552
+435,pizza,0.670711,food,0.212289,wood,0.048776,cake,0.019326,water,0.016211
+436,0,0.211855,5,0.14518,7,0.132091,8,0.102484,4,0.102141
+437,right,0.287448,left,0.191482,water,0.167013,elephant,0.121713,giraffe,0.042725
+438,tennis,0.996708,skateboarding,0.001854,baseball,0.000912,frisbee,0.000319,skiing,6.4e-05
+439,skateboarding,0.996468,skateboard,0.002888,baseball,0.000298,black and white,9.2e-05,standing,9.1e-05
+440,surfing,0.810949,skateboarding,0.090322,standing,0.067913,frisbee,0.02712,phone,0.000522
+441,eating,0.695674,standing,0.300523,skiing,0.001518,food,0.000599,brown,0.000213
+442,giraffe,0.279623,cat,0.265778,food,0.133121,eating,0.066157,none,0.040441
+443,4,0.28612,0,0.259721,6,0.10933,1,0.104019,10,0.056388
+444,elephant,0.965368,horse,0.034483,sheep,8.8e-05,giraffe,1.2e-05,water,1e-05
+445,table,0.93023,wood,0.054517,eating,0.004354,broccoli,0.003638,grass,0.003274
+446,woman,0.378126,cake,0.21927,food,0.104592,phone,0.08842,none,0.036217
+447,black and white,0.862068,pink,0.03954,brown,0.037582,black,0.025579,orange,0.008017
+448,water,0.429458,surfboard,0.352573,surfing,0.056113,kite,0.019392,woman,0.018075
+449,yellow,0.343408,black and white,0.247506,orange,0.081162,brown,0.07737,blue,0.068948
+450,surfing,0.523137,standing,0.435872,skateboarding,0.03919,snowboarding,0.000764,baseball,0.000304
+451,gray,0.316124,blue,0.204255,yellow,0.148454,orange,0.114423,black,0.085208
+452,surfboard,0.390403,skateboard,0.371072,skateboarding,0.151991,horse,0.024571,water,0.012069
+453,black and white,0.272515,white,0.11452,black,0.095335,blue,0.092583,green,0.090881
+454,woman,0.953878,man,0.033808,phone,0.007558,dog,0.002416,none,0.000516
+455,baseball,0.993268,skateboarding,0.005505,standing,0.001168,surfing,1.4e-05,orange,7e-06
+456,table,0.525132,left,0.300382,right,0.116261,water,0.027831,wood,0.006042
+457,eating,0.530514,standing,0.44218,kitchen,0.015035,orange,0.005888,none,0.001727
+458,tennis,0.997367,phone,0.000602,baseball,0.000499,nothing,0.000482,surfboard,0.000235
+459,sheep,0.983702,elephant,0.011363,horse,0.004774,giraffe,4.1e-05,standing,3.9e-05
+460,skateboard,0.654471,hat,0.316482,skateboarding,0.024309,none,0.002112,surfboard,0.000765
+461,right,0.691244,left,0.300365,water,0.002993,standing,0.002667,man,0.000836
+462,table,0.971367,laptop,0.012715,wood,0.009449,grass,0.00238,pink,0.000523
+463,bathroom,0.991594,kitchen,0.00766,living room,0.000611,surfing,5e-05,yes,3e-05
+464,giraffe,0.994013,elephant,0.00301,sheep,0.00117,dog,0.000641,cat,0.000491
+465,food,0.680412,pizza,0.076191,table,0.067766,eating,0.047308,broccoli,0.040465
+466,yellow,0.917977,red,0.027398,blue,0.025339,black,0.005914,orange,0.00572
+467,10,0.35904,4,0.142677,8,0.095555,5,0.084327,1,0.061755
+468,elephant,0.999845,sheep,0.000111,horse,2.2e-05,sunny,1.2e-05,grass,2e-06
+469,snow,0.999437,skiing,0.000269,grass,0.000177,nothing,5.9e-05,hat,1.1e-05
+470,man,0.565294,woman,0.376567,kite,0.024286,hat,0.008009,sunny,0.006797
+471,none,0.455812,left,0.29115,right,0.197773,woman,0.012183,cake,0.01092
+472,elephant,0.999714,horse,0.000259,sheep,7e-06,dog,7e-06,sunny,6e-06
+473,woman,0.57587,man,0.233583,surfboard,0.121656,no,0.031798,standing,0.011561
+474,black and white,0.78614,yellow,0.04459,gray,0.044416,black,0.028789,red,0.025258
+475,sheep,0.999776,elephant,0.000141,dog,3.2e-05,horse,1.7e-05,cat,1.6e-05
+476,table,0.761482,wood,0.206961,grass,0.011361,orange,0.003451,nothing,0.002515
+477,4,0.359961,1,0.14086,0,0.13021,5,0.113821,6,0.075378
+478,tennis,0.999267,skiing,0.000261,left,9.6e-05,baseball,8e-05,white,6.8e-05
+479,snow,0.994867,skiing,0.00233,nothing,0.001101,hat,0.000574,snowboarding,0.000398
+480,broccoli,0.908227,pizza,0.061926,apple,0.014824,orange,0.009534,cake,0.001428
+481,sheep,0.999347,grass,0.000181,horse,0.000164,elephant,0.000134,snow,6.6e-05
+482,right,0.299474,left,0.240634,none,0.20303,grass,0.097035,dog,0.078582
+483,blue,0.509648,black,0.111573,yellow,0.078693,white,0.058309,red,0.056736
+484,apple,0.991177,laptop,0.006298,phone,0.000813,none,0.000336,living room,0.000263
+485,1,0.282234,2,0.201753,4,0.139545,3,0.093778,0,0.070031
+486,eating,0.644064,standing,0.321022,skateboarding,0.026095,giraffe,0.005755,frisbee,0.000958
+487,living room,0.927568,kitchen,0.057529,table,0.006871,bathroom,0.004436,standing,0.000622
+488,laptop,0.896626,nothing,0.089562,phone,0.007504,skateboard,0.002533,cat,0.000872
+489,sheep,0.997943,dog,0.000743,horse,0.000402,cat,0.000388,water,9.7e-05
+490,horse,0.654501,nothing,0.325111,frisbee,0.005771,grass,0.004674,skateboard,0.002191
+491,8,0.268321,4,0.191605,9,0.118805,5,0.117708,6,0.07323
+492,elephant,0.999897,horse,4.9e-05,sheep,4.6e-05,water,4e-06,sunny,2e-06
+493,broccoli,0.999956,eating,2.1e-05,nothing,1.1e-05,standing,4e-06,food,3e-06
+494,snowboarding,0.543978,skiing,0.306928,skateboarding,0.113358,standing,0.0241,surfing,0.00953
+495,snow,0.993856,nothing,0.004648,surfboard,0.000585,hat,0.000223,skateboard,0.000122
+496,purple,0.58836,pink,0.284165,orange,0.028909,white,0.026322,black,0.020182
+497,kitchen,0.999938,living room,3.5e-05,bathroom,1.9e-05,right,4e-06,standing,2e-06
+498,blue,0.218778,white,0.177345,gray,0.095297,red,0.094464,black,0.089175
+499,pink,0.20286,yellow,0.181399,blue,0.125713,purple,0.089843,red,0.069087
+500,laptop,0.578015,none,0.104854,nothing,0.09039,water,0.074353,apple,0.04179
+501,pizza,0.546513,food,0.340001,wood,0.076459,none,0.013287,water,0.009645
+502,snowboarding,0.798794,skiing,0.199468,snow,0.000482,skateboarding,0.000408,surfing,0.000356
+503,woman,0.748074,kite,0.235795,man,0.009582,no,0.004894,sunny,0.000753
+504,horse,0.243393,standing,0.122625,woman,0.11862,snow,0.080734,water,0.079327
+505,horse,0.508435,dog,0.247791,sheep,0.128553,elephant,0.060724,food,0.033798
+506,0,0.295351,4,0.236396,10,0.091094,6,0.088119,5,0.068093
+507,dog,0.986507,cat,0.007809,horse,0.002631,elephant,0.002386,giraffe,0.000236
+508,snowboarding,0.570168,skiing,0.423299,skateboarding,0.004066,standing,0.001876,snow,0.000223
+509,none,0.619393,apple,0.32228,orange,0.017014,wood,0.01484,purple,0.009214
+510,cat,0.507527,orange,0.107428,white,0.062662,nothing,0.054869,brown,0.031756
+511,black and white,0.260716,black,0.163092,white,0.110327,blue,0.098836,brown,0.072575
+512,kitchen,0.999943,right,2.7e-05,living room,1.2e-05,bathroom,1e-05,yes,2e-06
+513,sheep,0.998799,horse,0.000271,elephant,0.000263,giraffe,0.000224,dog,0.000165
+514,apple,0.909068,none,0.058915,phone,0.010501,hat,0.010099,black and white,0.003594
+515,pink,0.312458,yellow,0.211046,purple,0.176939,brown,0.165976,black and white,0.03111
+516,4,0.628211,9,0.081739,2,0.056898,0,0.045463,7,0.044824
+517,0,0.309739,4,0.271482,1,0.237311,8,0.029178,9,0.028923
+518,6,0.521362,10,0.134914,7,0.089609,9,0.081909,3,0.072426
+519,giraffe,0.965037,sheep,0.013506,horse,0.011088,elephant,0.006582,dog,0.001842
+520,3,0.424127,1,0.09206,10,0.088793,7,0.086652,2,0.081243
+521,standing,0.598758,eating,0.395562,surfing,0.002854,kitchen,0.000789,food,0.000553
+522,frisbee,0.937597,nothing,0.036468,grass,0.005861,surfboard,0.004802,woman,0.002531
+523,1,0.348123,3,0.116927,10,0.103934,9,0.084091,6,0.070657
+524,4,0.306135,8,0.185953,1,0.108069,3,0.106238,9,0.058785
+525,standing,0.972933,eating,0.012999,surfing,0.011859,skateboarding,0.001252,skiing,0.000415
+526,elephant,0.999829,horse,0.000154,sheep,7e-06,sunny,3e-06,giraffe,3e-06
+527,sheep,0.999379,horse,0.000543,elephant,6e-05,dog,6e-06,grass,4e-06
+528,eating,0.969154,standing,0.029575,skiing,0.000467,broccoli,0.000317,food,0.000175
+529,elephant,0.999737,horse,8.4e-05,sunny,4.9e-05,water,4.1e-05,giraffe,3.2e-05
+530,skateboarding,0.997132,standing,0.000959,skateboard,0.000785,snowboarding,0.000491,surfing,0.000355
+531,skateboarding,0.994282,skateboard,0.00493,snowboarding,0.000314,baseball,0.000255,tennis,9e-05
+532,pink,0.876382,white,0.054915,brown,0.016585,purple,0.01555,wii,0.011466
+533,standing,0.665973,surfing,0.171036,skateboarding,0.073562,5,0.011414,eating,0.010681
+534,horse,0.902797,left,0.034869,right,0.013762,surfing,0.013443,standing,0.011058
+535,12,0.3575,none,0.193234,1,0.059395,5,0.052621,wood,0.049627
+536,green,0.295389,blue,0.227924,white,0.137033,brown,0.091284,black,0.085169
+537,4,0.640566,0,0.131416,8,0.070998,6,0.032696,3,0.028742
+538,8,0.545289,9,0.105503,4,0.086446,6,0.06654,3,0.064619
+539,pizza,0.997921,cake,0.00083,wood,0.000442,table,0.000404,water,9.2e-05
+540,cake,0.985867,pizza,0.011231,pink,0.001024,food,0.000883,table,0.000581
+541,living room,0.999912,wii,5.3e-05,kitchen,2.9e-05,standing,2e-06,none,1e-06
+542,water,0.278525,orange,0.183376,wood,0.170926,table,0.108223,pizza,0.050723
+543,giraffe,0.997335,elephant,0.001009,horse,0.000955,sheep,0.000315,sunny,0.000195
+544,standing,0.92924,horse,0.056353,skateboarding,0.002895,none,0.002317,nothing,0.001456
+545,snowboarding,0.831596,skiing,0.092486,skateboarding,0.066876,baseball,0.00657,surfing,0.000458
+546,white,0.262949,black,0.192754,green,0.15159,black and white,0.085367,brown,0.085034
+547,red,0.348269,yellow,0.133648,white,0.109037,blue,0.103787,orange,0.063766
+548,man,0.463588,woman,0.344762,standing,0.052115,dog,0.044057,none,0.029781
+549,food,0.591738,water,0.136893,phone,0.077392,cake,0.069509,laptop,0.042824
+550,nothing,0.952688,dog,0.041492,grass,0.002054,hat,0.001373,none,0.00077
+551,surfboard,0.348394,horse,0.234816,frisbee,0.170126,nothing,0.095432,dog,0.075198
+552,cake,0.634287,pizza,0.334573,food,0.01921,water,0.006613,table,0.001257
+553,table,0.449816,right,0.317724,left,0.088401,living room,0.059582,no,0.033162
+554,pizza,0.993523,food,0.002692,broccoli,0.001992,water,0.000654,cake,0.000594
+555,no,0.519349,yes,0.35904,right,0.028398,standing,0.021269,left,0.021021
+556,elephant,0.942576,horse,0.055335,sunny,0.001144,sheep,0.000457,giraffe,0.000173
+557,8,0.207856,3,0.199406,10,0.13509,9,0.112927,4,0.080273
+558,living room,0.999953,kitchen,2.4e-05,wii,2.1e-05,standing,1e-06,bathroom,1e-06
+559,dog,0.580509,woman,0.246389,man,0.164532,none,0.004806,horse,0.000939
+560,8,0.243107,4,0.16955,9,0.111221,3,0.097832,5,0.069651
+561,laptop,0.94446,wood,0.030808,table,0.009885,hat,0.005406,water,0.002564
+562,nothing,0.480278,dog,0.245302,hat,0.151126,snow,0.034252,grass,0.032811
+563,stop,0.336679,none,0.228254,nothing,0.092946,eating,0.059777,wood,0.05093
+564,laptop,0.569614,apple,0.343135,none,0.029808,black and white,0.011095,cat,0.006272
+565,gray,0.405145,yellow,0.183238,black,0.119439,brown,0.0698,blue,0.055314
+566,laptop,0.888736,water,0.039393,cat,0.026707,apple,0.011464,food,0.007637
+567,4,0.453825,8,0.202567,5,0.086429,6,0.065412,9,0.054122
+568,8,0.632856,4,0.114494,3,0.075954,9,0.045089,7,0.029599
+569,frisbee,0.836861,grass,0.079375,sheep,0.021956,baseball,0.02095,standing,0.008204
+570,woman,0.621846,man,0.367354,dog,0.006643,standing,0.000904,right,0.000817
+571,skateboard,0.999525,skateboarding,0.000276,surfboard,7.9e-05,hat,3.1e-05,gray,2.6e-05
+572,wood,0.628754,snow,0.359304,hat,0.003988,skiing,0.003319,grass,0.001519
+573,white,0.75054,brown,0.061338,red,0.054025,blue,0.053814,orange,0.033808
+574,8,0.279759,6,0.144978,0,0.105191,3,0.101656,12,0.093833
+575,grass,0.302037,food,0.27474,nothing,0.208399,water,0.06933,dog,0.028287
+576,blue,0.312075,yellow,0.225935,silver,0.126924,orange,0.1197,black and white,0.055233
+577,sunny,0.990908,standing,0.009037,woman,2.7e-05,man,1e-05,hat,8e-06
+578,skiing,0.633426,snowboarding,0.35671,surfing,0.002865,baseball,0.002745,skateboarding,0.002499
+579,pizza,0.999931,cake,5.9e-05,food,7e-06,table,3e-06,water,1e-06
+580,woman,0.515476,man,0.441772,cat,0.013484,no,0.009599,dog,0.007958
+581,elephant,0.952852,horse,0.044348,dog,0.002074,sheep,0.000358,giraffe,0.000131
+582,cake,0.957864,pizza,0.041091,food,0.000601,surfboard,0.000116,table,6.3e-05
+583,elephant,0.999969,water,2.7e-05,horse,3e-06,giraffe,0.0,sunny,0.0
+584,skateboard,0.99571,skateboarding,0.003175,horse,0.000437,man,0.000103,woman,9.9e-05
+585,black and white,0.997447,gray,0.000617,black,0.000585,yellow,0.000361,blue,0.000209
+586,cake,0.749673,woman,0.172248,pink,0.03747,phone,0.018049,food,0.009182
+587,black and white,0.732247,white,0.168408,brown,0.030253,black,0.022394,none,0.010808
+588,red,0.62642,black and white,0.121912,blue,0.072443,pink,0.06664,white,0.023245
+589,kite,0.595058,nothing,0.183622,dog,0.102801,frisbee,0.051894,man,0.016361
+590,woman,0.701642,man,0.208217,no,0.041322,eating,0.021946,yes,0.013002
+591,grass,0.814344,snow,0.096126,nothing,0.02847,wood,0.016672,water,0.014372
+592,food,0.30113,water,0.207368,pizza,0.198646,cake,0.114296,laptop,0.068785
+593,skiing,0.828448,snowboarding,0.168638,standing,0.001273,skateboarding,0.001258,surfing,0.000109
+594,skateboard,0.997505,skateboarding,0.001101,hat,0.000322,horse,0.000288,grass,0.000154
+595,man,0.559396,woman,0.436297,right,0.000979,no,0.000736,standing,0.000562
+596,snowboarding,0.941436,skiing,0.03901,skateboarding,0.010458,surfing,0.004309,standing,0.002408
+597,12,0.199442,5,0.149603,4,0.137367,0,0.113548,8,0.10171
+598,black,0.406548,black and white,0.223437,white,0.218848,gray,0.035813,red,0.029807
+599,food,0.45784,water,0.33792,laptop,0.076364,pizza,0.04723,nothing,0.046046
+600,skiing,0.982204,snowboarding,0.016396,standing,0.001055,skateboarding,0.000141,surfing,8.3e-05
+601,pink,0.899744,gray,0.039263,blue,0.014178,purple,0.013075,orange,0.008094
+602,laptop,0.260486,orange,0.192822,apple,0.16884,pink,0.098869,none,0.067423
+603,frisbee,0.820512,kite,0.069084,woman,0.027804,standing,0.015966,nothing,0.012146
+604,wii,0.93662,phone,0.020017,woman,0.016147,laptop,0.01179,cake,0.003533
+605,right,0.417989,living room,0.318922,table,0.093266,none,0.046532,left,0.024377
+606,left,0.553499,right,0.432752,no,0.011737,none,0.000992,woman,0.000387
+607,giraffe,0.993001,sheep,0.004905,horse,0.001302,elephant,0.000337,dog,0.000156
+608,blue,0.307024,silver,0.1468,black,0.106001,brown,0.104002,gray,0.088871
+609,4,0.264109,10,0.180283,5,0.178357,0,0.13996,12,0.086237
+610,2,0.202804,1,0.146252,5,0.11896,3,0.102001,4,0.093055
+611,living room,0.999579,kitchen,0.000316,yes,2.6e-05,bathroom,1.8e-05,table,1.8e-05
+612,right,0.413256,left,0.343942,no,0.154724,standing,0.023497,table,0.019029
+613,sunny,0.998384,stop,0.001237,standing,0.000344,broccoli,1.3e-05,wood,6e-06
+614,pink,0.884519,purple,0.042454,red,0.019033,brown,0.015996,blue,0.010338
+615,surfing,0.924944,standing,0.056587,surfboard,0.015127,skateboarding,0.000593,snowboarding,0.000547
+616,pizza,0.946646,cake,0.034197,food,0.016312,broccoli,0.001578,table,0.000608
+617,stop,0.999802,nothing,0.000189,hat,3e-06,black and white,2e-06,orange,1e-06
+618,table,0.96457,wood,0.018317,water,0.006159,eating,0.005289,standing,0.001213
+619,no,0.820384,yes,0.055191,woman,0.053388,standing,0.030065,kite,0.016187
+620,snow,0.992728,snowboarding,0.002146,nothing,0.002064,hat,0.001008,gray,0.000842
+621,tennis,0.996813,skateboarding,0.000926,surfing,0.00048,baseball,0.000431,bathroom,0.000259
+622,cake,0.589778,food,0.227602,table,0.083078,pizza,0.058567,nothing,0.027774
+623,right,0.754629,left,0.119341,none,0.088169,no,0.012952,table,0.004802
+624,tennis,0.998446,baseball,0.000614,skiing,0.000602,standing,0.000172,skateboarding,5e-05
+625,10,0.279121,9,0.172466,6,0.111016,0,0.068151,1,0.066735
+626,black and white,0.998814,white,0.000454,gray,0.000306,orange,0.000222,red,7.4e-05
+627,10,0.292356,7,0.113597,9,0.092219,8,0.081981,12,0.072773
+628,eating,0.894434,standing,0.099523,food,0.002774,kitchen,0.001967,pizza,0.000432
+629,man,0.398944,elephant,0.299672,woman,0.176858,no,0.077113,water,0.013638
+630,pink,0.983134,purple,0.006284,brown,0.00504,red,0.002089,white,0.000929
+631,table,0.588054,left,0.230736,living room,0.113555,kitchen,0.02117,right,0.019276
+632,standing,0.963232,eating,0.030513,sheep,0.003797,skiing,0.001917,surfing,0.000342
+633,snowboarding,0.42671,skateboarding,0.344802,standing,0.168742,surfing,0.037651,skiing,0.020531
+634,pizza,0.996652,food,0.002076,cake,0.000891,table,0.000225,nothing,7e-05
+635,skateboarding,0.513256,baseball,0.23407,standing,0.120489,frisbee,0.050819,eating,0.050227
+636,nothing,0.494105,woman,0.175321,food,0.095693,cake,0.037255,water,0.030229
+637,broccoli,0.740701,wood,0.217778,food,0.01538,eating,0.011209,nothing,0.004389
+638,kitchen,0.999249,living room,0.000695,standing,2.1e-05,eating,1.1e-05,wii,6e-06
+639,standing,0.916956,eating,0.079888,skateboarding,0.001414,surfing,0.000468,skiing,0.000294
+640,wood,0.99995,laptop,1.5e-05,standing,7e-06,grass,7e-06,table,6e-06
+641,white,0.256467,green,0.196029,silver,0.186687,black,0.091496,black and white,0.085953
+642,sunny,0.990598,standing,0.009132,no,9.2e-05,woman,8.8e-05,man,5.5e-05
+643,4,0.334848,5,0.216194,0,0.193984,8,0.060348,7,0.060107
+644,hat,0.651795,nothing,0.208123,orange,0.027838,food,0.020688,laptop,0.018836
+645,12,0.249024,0,0.122108,8,0.121513,4,0.104751,6,0.101528
+646,surfboard,0.839679,horse,0.110843,water,0.027591,nothing,0.011937,snow,0.002182
+647,4,0.24763,10,0.1722,7,0.118034,0,0.101231,9,0.080992
+648,food,0.679972,nothing,0.068654,stop,0.057139,eating,0.053677,none,0.052845
+649,8,0.442762,4,0.110968,6,0.096082,9,0.083314,10,0.066554
+650,snow,0.982581,snowboarding,0.007613,skiing,0.003747,surfboard,0.00188,horse,0.001026
+651,none,0.615942,water,0.210795,wood,0.109146,apple,0.022348,orange,0.020588
+652,wood,0.99986,grass,0.000134,none,2e-06,water,1e-06,apple,1e-06
+653,kite,0.9911,frisbee,0.003492,woman,0.002294,surfboard,0.001611,nothing,0.000621
+654,snow,0.498736,hat,0.106915,skiing,0.084412,skateboard,0.063345,woman,0.048759
+655,black and white,0.595395,black,0.120549,white,0.068855,blue,0.050326,green,0.049497
+656,white,0.456597,green,0.145014,red,0.092899,pink,0.0681,yellow,0.051204
+657,kitchen,0.975602,living room,0.023765,food,0.000212,standing,0.00015,eating,8.1e-05
+658,none,0.866966,food,0.054007,left,0.009778,right,0.005234,0,0.005053
+659,stop,0.302661,left,0.184652,standing,0.114653,green,0.062947,none,0.045339
+660,gray,0.823351,blue,0.038443,black and white,0.037773,orange,0.028905,black,0.027474
+661,standing,0.996534,eating,0.00242,surfing,0.000313,skateboarding,0.000257,elephant,0.000127
+662,skateboarding,0.500191,skateboard,0.413864,baseball,0.042279,standing,0.024279,horse,0.005903
+663,blue,0.561426,gray,0.156055,white,0.077253,black,0.058592,red,0.054394
+664,pink,0.71619,purple,0.168951,red,0.056357,blue,0.023168,white,0.00746
+665,water,0.522991,food,0.318452,elephant,0.030982,dog,0.029448,surfboard,0.024128
+666,yellow,0.38179,blue,0.247467,gray,0.124921,red,0.121137,black,0.045788
+667,snowboarding,0.968342,skiing,0.025446,surfing,0.003652,baseball,0.000812,skateboarding,0.000722
+668,9,0.467117,8,0.264439,6,0.092567,7,0.041703,5,0.030362
+669,sunny,0.995343,standing,0.004609,hat,1.5e-05,woman,1.4e-05,grass,6e-06
+670,stop,0.954401,hat,0.013439,nothing,0.01059,wood,0.004295,sunny,0.00382
+671,baseball,0.505422,skateboarding,0.162175,standing,0.105942,eating,0.081229,frisbee,0.0576
+672,0,0.195966,10,0.132112,4,0.127798,7,0.107946,5,0.093619
+673,horse,0.999031,woman,0.000498,skateboard,0.000262,surfboard,6.4e-05,dog,3.3e-05
+674,sunny,0.95551,standing,0.043697,woman,0.000636,hat,6.5e-05,man,2.3e-05
+675,hat,0.269895,nothing,0.107567,black and white,0.091827,laptop,0.078851,cat,0.064861
+676,4,0.229585,10,0.227298,0,0.153198,1,0.068514,9,0.068114
+677,skiing,0.862175,snowboarding,0.133093,standing,0.003678,surfing,0.000435,skateboarding,0.00028
+678,1,0.208625,0,0.158559,4,0.151594,10,0.110045,9,0.06179
+679,none,0.997213,food,0.000497,orange,0.000446,nothing,0.000229,left,0.000194
+680,sheep,0.997654,right,0.000983,giraffe,0.000376,standing,0.000252,dog,0.000157
+681,hat,0.962508,grass,0.008871,standing,0.007354,eating,0.0071,wood,0.005174
+682,4,0.166515,0,0.155665,10,0.143405,12,0.127267,5,0.106653
+683,water,0.993726,table,0.002003,wood,0.00166,food,0.001115,phone,0.000556
+684,laptop,0.267746,living room,0.112709,standing,0.102823,black and white,0.085077,gray,0.080392
+685,9,0.31969,4,0.179681,8,0.133658,0,0.060421,3,0.057993
+686,baseball,0.767403,skateboarding,0.228623,frisbee,0.002582,standing,0.000754,tennis,0.000404
+687,phone,0.29467,cake,0.270933,pizza,0.190253,laptop,0.109681,wii,0.054829
+688,laptop,0.849564,nothing,0.086873,grass,0.017615,table,0.012345,snow,0.011066
+689,8,0.405954,4,0.147458,9,0.105127,3,0.079431,0,0.049755
+690,nothing,0.65683,kite,0.247365,hat,0.037493,grass,0.019451,frisbee,0.012461
+691,sheep,0.999923,horse,6.7e-05,snow,4e-06,elephant,4e-06,giraffe,1e-06
+692,horse,0.892447,standing,0.051681,surfboard,0.02167,grass,0.016167,water,0.005501
+693,laptop,0.333663,food,0.276616,nothing,0.130792,water,0.067063,kitchen,0.04737
+694,stop,0.994949,nothing,0.003953,hat,0.00052,standing,0.000318,pink,6.5e-05
+695,sheep,0.295406,9,0.197553,giraffe,0.07197,standing,0.043312,0,0.036615
+696,hat,0.542872,woman,0.348372,man,0.044388,no,0.031476,none,0.015491
+697,9,0.246894,4,0.129977,1,0.120092,5,0.108494,8,0.107649
+698,white,0.627937,black,0.144701,blue,0.072973,gray,0.047161,pink,0.038118
+699,9,0.458649,12,0.132339,10,0.12029,6,0.082472,8,0.066658
+700,white,0.27266,brown,0.153098,purple,0.127824,pink,0.090597,blue,0.067096
+701,black and white,0.906432,white,0.041105,gray,0.017898,blue,0.013696,black,0.00976
+702,snowboarding,0.806044,surfing,0.096917,skateboarding,0.053837,standing,0.031835,skiing,0.008435
+703,wood,0.87208,apple,0.070971,none,0.019139,table,0.010305,water,0.005346
+704,wii,0.97401,pizza,0.014607,food,0.004437,living room,0.002691,phone,0.001588
+705,wii,0.999747,laptop,0.000136,living room,5.6e-05,phone,4.7e-05,standing,3e-06
+706,10,0.192956,5,0.178804,9,0.130752,7,0.124826,6,0.106561
+707,black and white,0.98503,white,0.010937,black,0.001206,orange,0.000644,pink,0.000492
+708,kitchen,0.670037,living room,0.328148,bathroom,0.000545,table,0.000363,standing,0.000244
+709,apple,0.995377,pizza,0.003153,wood,0.000513,cake,0.000156,bathroom,0.000143
+710,red,0.245536,hat,0.224,black,0.162686,blue,0.118213,green,0.097906
+711,snowboarding,0.830417,skiing,0.153837,skateboarding,0.008578,baseball,0.002438,snow,0.002318
+712,phone,0.614244,laptop,0.161887,woman,0.071557,wii,0.05562,cake,0.040218
+713,elephant,0.999863,horse,0.000101,dog,1.6e-05,water,1e-05,orange,2e-06
+714,8,0.359664,9,0.116389,6,0.099747,3,0.084242,7,0.074489
+715,red,0.364766,pink,0.203867,blue,0.110449,gray,0.065783,black,0.042953
+716,right,0.690087,left,0.280151,no,0.028014,none,0.001308,woman,0.000203
+717,cake,0.855948,woman,0.079276,phone,0.036154,man,0.004651,nothing,0.003947
+718,water,0.678297,kite,0.081726,grass,0.041417,man,0.028134,frisbee,0.026636
+719,white,0.724284,orange,0.056952,black,0.053711,red,0.046711,blue,0.033579
+720,elephant,0.99765,horse,0.002078,grass,7.6e-05,man,6.3e-05,sheep,2.6e-05
+721,elephant,0.999952,horse,1.5e-05,sheep,1.4e-05,water,1.2e-05,sunny,4e-06
+722,elephant,0.649767,water,0.313287,grass,0.025893,food,0.00642,horse,0.000574
+723,broccoli,0.883213,pizza,0.104766,food,0.010892,eating,0.000455,cake,0.000253
+724,hat,0.994732,nothing,0.003318,none,0.001299,food,0.000204,standing,8.6e-05
+725,bathroom,0.999219,kitchen,0.000506,living room,0.00018,surfing,4.2e-05,eating,1.3e-05
+726,pink,0.804106,purple,0.096342,brown,0.025534,white,0.025237,red,0.017185
+727,orange,0.943435,white,0.029624,blue,0.007519,black,0.006565,purple,0.002865
+728,black and white,0.756434,black,0.131673,gray,0.031275,orange,0.018136,blue,0.013165
+729,sunny,0.972244,standing,0.025455,wood,0.001219,hat,0.000403,broccoli,0.000239
+730,elephant,0.762419,horse,0.234692,sunny,0.000883,grass,0.000715,water,0.000574
+731,cat,0.302548,food,0.258783,nothing,0.177859,dog,0.078463,none,0.066851
+732,baseball,0.993883,standing,0.002706,skateboarding,0.002296,surfing,0.000238,tennis,0.000177
+733,4,0.279709,9,0.188799,8,0.112713,6,0.091924,3,0.087447
+734,white,0.637992,silver,0.225052,orange,0.04787,green,0.026591,brown,0.016641
+735,5,0.237644,1,0.143366,0,0.11932,4,0.109708,10,0.109067
+736,horse,0.928074,giraffe,0.034946,sheep,0.024159,dog,0.007558,elephant,0.003549
+737,horse,0.991018,sheep,0.00545,dog,0.003075,elephant,0.000403,standing,1.8e-05
+738,apple,0.872319,black and white,0.072696,orange,0.053082,white,0.000533,black,0.000485
+739,pizza,0.699914,stop,0.098689,food,0.032417,kitchen,0.028055,eating,0.015253
+740,black,0.406855,green,0.14775,black and white,0.087112,brown,0.080095,gray,0.062561
+741,laptop,0.341052,nothing,0.295156,gray,0.041374,snow,0.041133,skateboard,0.04018
+742,snowboarding,0.614464,skateboarding,0.249603,skiing,0.119761,standing,0.009163,surfing,0.003797
+743,laptop,0.556163,surfboard,0.099423,apple,0.08405,cat,0.0678,water,0.054373
+744,snowboarding,0.914042,skiing,0.082524,surfing,0.001463,snow,0.000736,skateboarding,0.00068
+745,broccoli,0.999164,food,0.000556,eating,0.000176,nothing,5.5e-05,pizza,3.2e-05
+746,horse,0.951101,elephant,0.039719,dog,0.00803,woman,0.00031,man,0.000258
+747,man,0.499796,woman,0.449767,none,0.021154,kitchen,0.006962,no,0.005705
+748,broccoli,0.823856,food,0.149013,orange,0.007625,nothing,0.005622,pizza,0.004753
+749,pizza,0.999537,kitchen,0.000209,table,8.2e-05,food,6e-05,broccoli,3.1e-05
+750,snowboarding,0.715097,skiing,0.283475,surfing,0.000495,snow,0.00035,skateboarding,0.00021
+751,pizza,0.636166,water,0.199301,food,0.108464,table,0.03263,cake,0.006552
+752,baseball,0.997955,standing,0.000709,skateboarding,0.000373,orange,0.000232,tennis,0.000116
+753,black and white,0.996644,orange,0.001397,yellow,0.000602,black,0.000504,gray,0.000199
+754,10,0.176746,1,0.151919,4,0.117165,12,0.111854,3,0.109905
+755,black and white,0.356115,black,0.135629,white,0.134278,blue,0.104499,silver,0.103181
+756,frisbee,0.970302,grass,0.009046,nothing,0.008632,surfboard,0.00644,white,0.002174
+757,woman,0.679613,man,0.314203,no,0.004335,right,0.000569,standing,0.000304
+758,gray,0.653822,blue,0.079789,brown,0.051415,orange,0.045197,black,0.03513
+759,wood,0.726136,water,0.114779,dog,0.030118,table,0.022294,food,0.020539
+760,sunny,0.594926,standing,0.351451,woman,0.033531,sheep,0.014879,no,0.001791
+761,laptop,0.712944,cat,0.105556,apple,0.071563,standing,0.038155,living room,0.018523
+762,table,0.993859,wood,0.003129,laptop,0.002389,skateboard,0.00014,grass,0.000109
+763,12,0.218684,4,0.20918,7,0.107834,10,0.090651,8,0.080175
+764,sheep,0.997014,horse,0.001444,dog,0.001422,giraffe,4.2e-05,grass,3.2e-05
+765,skateboard,0.999384,skateboarding,0.000359,surfboard,0.000161,hat,2.7e-05,grass,2.4e-05
+766,no,0.976187,yes,0.022569,right,0.000658,standing,0.000166,woman,0.000109
+767,standing,0.960185,eating,0.038347,skateboarding,0.000651,black and white,0.000453,surfing,0.000152
+768,table,0.764256,wood,0.164316,surfboard,0.016721,water,0.013331,standing,0.01195
+769,skateboarding,0.210235,food,0.158693,nothing,0.151426,tennis,0.097007,frisbee,0.066672
+770,table,0.991919,wood,0.004152,water,0.003442,grass,0.000138,orange,8.3e-05
+771,right,0.955801,left,0.030101,no,0.012067,water,0.000902,none,0.000603
+772,skiing,0.729254,snowboarding,0.267754,snow,0.001199,standing,0.001149,eating,0.000522
+773,blue,0.269126,pink,0.207965,purple,0.182813,gray,0.0824,red,0.061092
+774,silver,0.28092,gray,0.155044,purple,0.121044,blue,0.102029,white,0.095287
+775,broccoli,0.999778,eating,0.000181,nothing,1.5e-05,standing,9e-06,food,4e-06
+776,8,0.264247,0,0.146431,4,0.114263,9,0.095284,7,0.091188
+777,skateboard,0.992167,horse,0.003482,surfboard,0.002842,snow,0.000528,black and white,0.000357
+778,food,0.64116,woman,0.099873,living room,0.096047,water,0.07027,table,0.018547
+779,surfing,0.707896,dog,0.093401,surfboard,0.050583,water,0.047519,standing,0.02334
+780,right,0.645854,left,0.25034,no,0.062926,none,0.020191,woman,0.007486
+781,giraffe,0.991904,elephant,0.006561,horse,0.000992,sunny,0.000155,sheep,9.4e-05
+782,surfboard,0.738428,water,0.117868,nothing,0.060319,woman,0.018111,dog,0.011739
+783,stop,0.999996,nothing,4e-06,red,0.0,hat,0.0,broccoli,0.0
+784,phone,0.996435,laptop,0.00114,woman,0.000789,cake,0.000398,wii,0.000354
+785,woman,0.545804,no,0.209606,none,0.096528,man,0.055108,food,0.024359
+786,giraffe,0.701211,elephant,0.211779,sheep,0.016015,horse,0.011948,dog,0.01149
+787,frisbee,0.913018,baseball,0.038796,tennis,0.025945,skateboarding,0.020404,standing,0.000737
+788,skateboarding,0.945614,standing,0.052759,surfing,0.000442,snowboarding,0.000429,skateboard,0.000316
+789,skateboarding,0.996142,skateboard,0.00161,standing,0.000635,surfing,0.000563,snowboarding,0.000343
+790,wii,0.999972,phone,1.9e-05,living room,4e-06,laptop,4e-06,woman,1e-06
+791,right,0.521273,left,0.18478,no,0.107151,yes,0.079008,kitchen,0.072502
+792,sheep,0.83553,horse,0.075546,water,0.019554,none,0.016211,elephant,0.013651
+793,surfing,0.907777,standing,0.091297,skateboarding,0.000396,surfboard,0.000174,skiing,0.000153
+794,food,0.292128,none,0.182452,kitchen,0.152445,water,0.129126,laptop,0.048724
+795,wii,0.789947,phone,0.190444,tennis,0.005876,skateboarding,0.005145,frisbee,0.003048
+796,stop,0.999959,nothing,3.3e-05,water,4e-06,standing,1e-06,hat,1e-06
+797,wii,0.462001,food,0.280218,woman,0.102284,standing,0.057826,frisbee,0.03282
+798,sunny,0.954119,standing,0.045239,sheep,0.00027,woman,0.000121,horse,7.1e-05
+799,skateboarding,0.822481,skateboard,0.137115,frisbee,0.019409,phone,0.008091,wii,0.004165
+800,sheep,0.892227,grass,0.052392,giraffe,0.022271,standing,0.013883,right,0.006089
+801,baseball,0.98574,standing,0.006554,tennis,0.002355,surfing,0.001445,skateboarding,0.00083
+802,pizza,0.478384,broccoli,0.207364,white,0.200592,green,0.040832,orange,0.015438
+803,sheep,0.999826,elephant,0.000109,giraffe,2.7e-05,water,1.5e-05,food,6e-06
+804,food,0.238236,surfboard,0.183019,none,0.104894,nothing,0.095135,tennis,0.082011
+805,standing,0.679392,skateboarding,0.318425,surfing,0.001391,eating,0.000187,skiing,0.000152
+806,right,0.481824,left,0.406927,grass,0.050364,sheep,0.020112,water,0.006991
+807,blue,0.267008,silver,0.142084,brown,0.093569,gray,0.089984,black,0.078141
+808,5,0.429564,9,0.192488,12,0.126979,3,0.108823,1,0.045364
+809,skateboarding,0.999968,standing,1.7e-05,skateboard,8e-06,surfing,4e-06,snowboarding,3e-06
+810,dog,0.99673,cat,0.001158,horse,0.001042,none,0.00067,elephant,0.000246
+811,gray,0.766995,blue,0.126932,black and white,0.022101,black,0.021047,orange,0.019927
+812,green,0.461635,white,0.260348,orange,0.075213,purple,0.058604,red,0.047832
+813,black and white,0.628767,nothing,0.131539,wood,0.079783,hat,0.030759,none,0.03052
+814,1,0.322159,2,0.168157,3,0.119296,0,0.106418,6,0.070287
+815,phone,0.984138,laptop,0.010816,man,0.002524,woman,0.001383,wii,0.00035
+816,black and white,0.913835,yellow,0.036962,blue,0.01317,white,0.009546,silver,0.007515
+817,skateboard,0.997386,skateboarding,0.001784,phone,0.000196,horse,0.000162,man,0.000159
+818,blue,0.422484,gray,0.137513,red,0.126189,orange,0.096375,black,0.073032
+819,4,0.19009,5,0.126195,1,0.116997,0,0.111258,8,0.102496
+820,skiing,0.748498,snowboarding,0.246527,snow,0.002072,standing,0.001946,eating,0.000745
+821,nothing,0.343464,black and white,0.135822,eating,0.098982,standing,0.069915,food,0.049577
+822,broccoli,0.999985,nothing,6e-06,eating,5e-06,standing,1e-06,food,1e-06
+823,skateboard,0.98732,skateboarding,0.002737,surfboard,0.002592,gray,0.002571,horse,0.002341
+824,right,0.934999,left,0.049048,none,0.011347,kitchen,0.003529,no,0.000335
+825,stop,0.983883,surfboard,0.003507,nothing,0.003065,red,0.001798,black and white,0.001104
+826,standing,0.656751,skateboarding,0.338727,eating,0.002078,surfing,0.001104,baseball,0.000762
+827,surfboard,0.864646,nothing,0.053784,dog,0.031128,woman,0.022952,horse,0.006627
+828,pink,0.719966,brown,0.091937,black,0.051521,purple,0.044632,white,0.027283
+829,10,0.260352,4,0.246015,5,0.111267,12,0.071003,6,0.070038
+830,silver,0.95677,yellow,0.01109,blue,0.009668,white,0.00669,brown,0.004675
+831,4,0.453303,8,0.357893,5,0.032837,7,0.032518,12,0.025375
+832,standing,0.670146,eating,0.32537,skateboarding,0.002155,surfing,0.001034,skiing,0.000333
+833,living room,0.848725,kitchen,0.082813,wii,0.067987,bathroom,0.000231,standing,0.000156
+834,broccoli,0.90739,eating,0.063833,standing,0.013224,table,0.00341,sunny,0.003331
+835,woman,0.264188,laptop,0.247697,living room,0.130273,wood,0.06449,none,0.055161
+836,skateboard,0.987863,grass,0.003295,snow,0.002908,horse,0.001703,skateboarding,0.001316
+837,baseball,0.822433,nothing,0.103242,9,0.023861,right,0.007992,orange,0.007537
+838,surfing,0.665377,skateboarding,0.173489,standing,0.151542,surfboard,0.003661,snowboarding,0.003534
+839,laptop,0.83273,cake,0.057254,woman,0.048025,nothing,0.020137,phone,0.010716
+840,phone,0.94935,cake,0.019516,standing,0.009112,woman,0.008762,eating,0.008199
+841,green,0.206015,blue,0.187076,gray,0.173067,red,0.112584,orange,0.093609
+842,skiing,0.99727,snowboarding,0.001653,snow,0.000397,right,0.000236,standing,1e-04
+843,hat,0.998309,nothing,0.000847,skateboard,0.000751,none,1.8e-05,black and white,1.8e-05
+844,black and white,0.786544,yellow,0.065901,gray,0.047374,green,0.030917,blue,0.022532
+845,horse,0.998473,surfboard,0.00123,skateboard,0.000105,woman,8.6e-05,elephant,2.6e-05
+846,silver,0.979574,brown,0.005637,white,0.004037,blue,0.003335,black,0.003201
+847,9,0.390249,1,0.089643,10,0.087995,4,0.084212,5,0.073523
+848,grass,0.930242,snow,0.031738,horse,0.023084,nothing,0.007472,hat,0.002087
+849,dog,0.758247,nothing,0.222828,man,0.003063,horse,0.00213,food,0.00208
+850,skateboard,0.993311,grass,0.003791,skateboarding,0.000796,gray,0.000532,hat,0.000324
+851,woman,0.281685,nothing,0.075667,dog,0.075078,man,0.069165,food,0.068093
+852,horse,0.9981,skateboard,0.001353,grass,0.000384,snow,2.7e-05,elephant,2.6e-05
+853,standing,0.731598,eating,0.261625,surfing,0.005377,skateboarding,0.000372,black and white,0.000285
+854,pink,0.220595,white,0.179649,gray,0.14063,blue,0.10329,brown,0.100774
+855,bathroom,0.661067,left,0.125185,kitchen,0.049023,right,0.042426,none,0.029388
+856,broccoli,0.807312,food,0.096044,none,0.026463,white,0.021181,orange,0.013891
+857,sunny,0.992323,standing,0.007525,man,8.1e-05,woman,4.4e-05,water,1.2e-05
+858,grass,0.619285,laptop,0.164094,table,0.158735,wood,0.016153,nothing,0.010348
+859,water,0.331152,woman,0.30329,cake,0.073818,phone,0.06489,food,0.048222
+860,wii,0.999914,phone,7.5e-05,laptop,4e-06,living room,4e-06,woman,3e-06
+861,frisbee,0.741525,kite,0.249108,baseball,0.003299,nothing,0.001302,skateboarding,0.001149
+862,elephant,0.290547,water,0.234375,woman,0.137245,giraffe,0.065851,sunny,0.03135
+863,1,0.162585,3,0.151509,6,0.10541,4,0.099788,12,0.091716
+864,woman,0.779795,man,0.10433,no,0.094808,hat,0.012657,none,0.00309
+865,kitchen,0.852369,right,0.060966,living room,0.039517,standing,0.024729,left,0.009875
+866,elephant,0.899974,man,0.026651,sunny,0.014834,water,0.014661,woman,0.014044
+867,cat,0.343562,table,0.191221,horse,0.06506,none,0.059007,laptop,0.056085
+868,man,0.257257,food,0.204304,woman,0.194568,none,0.142349,water,0.098602
+869,right,0.635448,left,0.131903,woman,0.119631,no,0.043074,water,0.023465
+870,hat,0.996808,nothing,0.002481,stop,0.00031,none,0.000114,grass,7.6e-05
+871,right,0.321382,table,0.259756,left,0.194168,living room,0.191906,no,0.010954
+872,living room,0.954353,wii,0.026036,bathroom,0.009283,kitchen,0.008893,woman,0.000468
+873,skateboard,0.822137,grass,0.080769,wood,0.042729,white,0.010974,surfboard,0.008818
+874,standing,0.949963,skateboarding,0.027326,wii,0.011413,none,0.005898,eating,0.003283
+875,surfboard,0.363717,food,0.221469,cake,0.101198,table,0.072748,nothing,0.060075
+876,snowboarding,0.778358,skiing,0.201663,standing,0.01073,snow,0.004041,right,0.001626
+877,surfboard,0.292086,horse,0.152126,kite,0.145159,woman,0.136898,water,0.062189
+878,pizza,0.516651,hat,0.373586,food,0.041265,nothing,0.026643,cake,0.017002
+879,phone,0.93882,skateboard,0.02555,skateboarding,0.007523,nothing,0.005355,woman,0.003161
+880,black,0.31255,white,0.211121,gray,0.075333,black and white,0.074092,blue,0.069129
+881,stop,0.886915,nothing,0.016877,hat,0.015367,sunny,0.013883,standing,0.013299
+882,none,0.178253,black and white,0.136671,water,0.129398,surfboard,0.086366,dog,0.042838
+883,red,0.293261,gray,0.158048,blue,0.1265,black,0.08635,black and white,0.079007
+884,9,0.573343,12,0.125824,baseball,0.102294,5,0.062776,10,0.054011
+885,skateboard,0.880274,phone,0.070446,skateboarding,0.021696,surfboard,0.019716,black and white,0.003473
+886,hat,0.987384,nothing,0.012041,none,0.000262,dog,0.000168,grass,9.1e-05
+887,giraffe,0.905308,right,0.06542,left,0.013085,standing,0.002931,table,0.002908
+888,woman,0.562094,none,0.158856,man,0.142676,dog,0.04623,no,0.028205
+889,red,0.343341,gray,0.234825,blue,0.085048,silver,0.065336,yellow,0.059373
+890,elephant,0.763036,sheep,0.173869,horse,0.053652,giraffe,0.005039,dog,0.00179
+891,laptop,0.573438,phone,0.143439,woman,0.134223,wii,0.040637,man,0.032845
+892,nothing,0.440052,grass,0.396778,hat,0.042728,horse,0.032002,snow,0.022782
+893,no,0.627629,yes,0.362336,standing,0.003308,right,0.003059,kitchen,0.000738
+894,broccoli,0.629217,white,0.186724,orange,0.128584,green,0.021784,none,0.006644
+895,bathroom,0.999296,kitchen,0.000376,surfing,0.000219,living room,6.5e-05,skiing,9e-06
+896,surfboard,0.971208,water,0.019844,surfing,0.004127,elephant,0.002379,standing,0.001035
+897,sheep,0.996916,none,0.001243,horse,0.000625,dog,0.000522,grass,0.000262
+898,laptop,0.816597,wii,0.150613,phone,0.020126,food,0.004561,woman,0.001861
+899,3,0.296522,10,0.106038,9,0.093727,8,0.084831,6,0.080179
+900,cat,0.999826,dog,9.9e-05,orange,2.7e-05,sheep,1.5e-05,giraffe,1.2e-05
+901,surfboard,0.993052,horse,0.002927,skateboard,0.001466,water,0.001102,woman,0.000399
+902,right,0.790611,left,0.168907,water,0.011653,elephant,0.008899,no,0.008693
+903,snowboarding,0.722045,skiing,0.272906,surfing,0.00218,skateboarding,0.002001,standing,0.000702
+904,no,0.802404,yes,0.195298,standing,0.000974,right,0.000811,left,0.000122
+905,giraffe,0.95058,horse,0.045558,sheep,0.001521,dog,0.000713,elephant,0.000667
+906,horse,0.990561,skateboard,0.007926,woman,0.000642,surfboard,0.0005,grass,0.000124
+907,surfboard,0.674564,woman,0.140708,skateboard,0.100756,nothing,0.027599,kite,0.022526
+908,3,0.270815,6,0.154023,8,0.141426,9,0.094394,4,0.080858
+909,4,0.376647,8,0.266301,3,0.095697,9,0.050815,1,0.047927
+910,purple,0.422164,yellow,0.197575,green,0.12193,white,0.054571,black and white,0.051239
+911,laptop,0.307886,phone,0.165768,hat,0.118933,nothing,0.0896,man,0.078763
+912,none,0.673835,water,0.178549,dog,0.047496,orange,0.040467,food,0.0095
+913,standing,0.98059,wii,0.013438,eating,0.003681,none,0.000804,living room,0.000469
+914,0,0.765363,1,0.080433,4,0.033529,5,0.021903,3,0.020778
+915,woman,0.908984,kite,0.048838,phone,0.017619,skateboard,0.0069,standing,0.00465
+916,6,0.412174,3,0.14575,10,0.12875,9,0.080177,8,0.064424
+917,horse,0.493727,water,0.33801,snow,0.042101,kite,0.036649,grass,0.022756
+918,4,0.248218,10,0.151104,8,0.148544,0,0.129436,9,0.076725
+919,surfing,0.887777,skateboarding,0.063066,standing,0.039006,surfboard,0.008176,snowboarding,0.001111
+920,standing,0.266402,living room,0.219565,laptop,0.158146,wood,0.129328,none,0.02897
+921,tennis,0.897833,black and white,0.031024,cake,0.019414,skateboard,0.009499,orange,0.009243
+922,snow,0.979682,nothing,0.012799,water,0.001553,hat,0.001295,surfboard,0.001036
+923,elephant,0.903947,horse,0.095089,sheep,0.000413,giraffe,0.000255,water,9.3e-05
+924,pink,0.555406,brown,0.184365,white,0.115944,black and white,0.025901,silver,0.022132
+925,surfing,0.614063,standing,0.183656,surfboard,0.151072,water,0.034643,red,0.00849
+926,sunny,0.994971,standing,0.004924,eating,2.1e-05,sheep,1.8e-05,broccoli,1.6e-05
+927,1,0.282207,2,0.226552,4,0.132437,3,0.083772,0,0.064105
+928,bathroom,0.99331,living room,0.006531,kitchen,0.000131,surfing,4e-06,yes,3e-06
+929,living room,0.999255,yes,0.000271,kitchen,0.000132,right,7.4e-05,table,5.5e-05
+930,surfing,0.946464,standing,0.045873,skateboarding,0.007412,snowboarding,8.7e-05,surfboard,8.7e-05
+931,pizza,0.849348,cake,0.095341,food,0.052447,nothing,0.000729,woman,0.000458
+932,water,0.668239,none,0.124825,table,0.07281,food,0.028513,purple,0.018699
+933,phone,0.997081,cake,0.002017,woman,0.000763,food,7.7e-05,pizza,1.5e-05
+934,standing,0.764233,eating,0.214093,skateboarding,0.019132,skiing,0.001114,baseball,0.000273
+935,10,0.262923,7,0.248931,12,0.116359,5,0.081749,9,0.065303
+936,grass,0.944168,wood,0.044415,standing,0.004028,eating,0.003005,hat,0.001243
+937,none,0.914903,laptop,0.036844,cat,0.023056,apple,0.00937,dog,0.003529
+938,wood,0.999991,grass,3e-06,table,2e-06,laptop,1e-06,hat,1e-06
+939,3,0.632829,1,0.141894,6,0.063521,0,0.049858,2,0.046428
+940,elephant,0.898303,horse,0.098645,grass,0.002704,water,0.00011,food,7e-05
+941,sunny,0.996948,standing,0.002749,sheep,6.8e-05,hat,4.9e-05,eating,3.7e-05
+942,wood,0.999775,grass,1e-04,food,7.5e-05,eating,3.1e-05,table,1.1e-05
+943,surfing,0.910937,standing,0.086782,skateboarding,0.0008,snowboarding,0.000361,surfboard,0.000347
+944,8,0.358199,5,0.165282,10,0.095262,9,0.091121,6,0.086779
+945,standing,0.98442,surfing,0.009641,eating,0.004051,skateboarding,0.001129,snowboarding,0.000195
+946,5,0.313624,4,0.172104,10,0.16861,skateboarding,0.065387,12,0.063499
+947,apple,0.825496,laptop,0.100929,none,0.028636,orange,0.012707,living room,0.005551
+948,skateboard,0.48582,horse,0.427898,snow,0.014191,woman,0.010182,grass,0.010103
+949,skateboard,0.69818,snow,0.287997,surfboard,0.003888,nothing,0.003235,horse,0.00255
+950,9,0.248394,5,0.218919,6,0.112319,3,0.110039,10,0.05974
+951,red,0.601157,green,0.165844,white,0.078186,silver,0.057651,pink,0.019273
+952,standing,0.914952,surfing,0.069392,eating,0.006582,skateboarding,0.004685,frisbee,0.001498
+953,elephant,0.999228,horse,0.000294,dog,0.000269,sunny,7e-05,man,6.4e-05
+954,4,0.352375,1,0.3185,9,0.064172,0,0.062259,3,0.045328
+955,kitchen,0.504682,none,0.106825,right,0.091016,0,0.04167,man,0.03121
+956,9,0.352381,3,0.153606,8,0.113788,6,0.092871,10,0.055294
+957,elephant,0.692944,sheep,0.304132,horse,0.002332,sunny,0.000339,grass,0.000111
+958,green,0.658088,brown,0.07753,black and white,0.055085,black,0.050995,blue,0.034606
+959,9,0.294037,10,0.146272,5,0.129463,12,0.129147,8,0.064694
+960,skateboarding,0.880399,standing,0.079837,surfing,0.0372,snowboarding,0.002238,eating,0.000104
+961,yellow,0.328901,green,0.193492,blue,0.116987,white,0.057518,red,0.04903
+962,giraffe,0.994204,elephant,0.003401,horse,0.002196,cat,6.3e-05,sheep,5.5e-05
+963,6,0.459363,0,0.073539,1,0.064771,12,0.064518,3,0.06327
+964,4,0.316306,8,0.161869,0,0.090171,1,0.075946,12,0.069828
+965,10,0.328204,5,0.178006,9,0.176277,6,0.090562,4,0.071641
+966,food,0.673716,none,0.193023,water,0.033542,nothing,0.028356,woman,0.0168
+967,pink,0.800233,brown,0.075421,black and white,0.05707,black,0.015181,white,0.012784
+968,water,0.862594,standing,0.104644,none,0.007376,stop,0.006664,food,0.005973
+969,standing,0.541668,surfing,0.094128,surfboard,0.093761,water,0.082421,food,0.059598
+970,table,0.39973,wood,0.276885,grass,0.189558,surfboard,0.02763,skateboard,0.022817
+971,snowboarding,0.511559,skiing,0.467374,surfing,0.013382,standing,0.004952,skateboarding,0.002206
+972,snowboarding,0.929401,skiing,0.068319,snow,0.000989,skateboarding,0.000533,surfing,0.000251
+973,1,0.27967,4,0.216218,3,0.100122,8,0.071598,5,0.063262
+974,brown,0.185841,gray,0.164963,blue,0.157423,black and white,0.137575,white,0.088912
+975,skateboarding,0.999509,standing,0.000372,skateboard,8.8e-05,baseball,1e-05,snowboarding,9e-06
+976,woman,0.396233,no,0.302323,man,0.21606,skiing,0.046544,right,0.033524
+977,surfboard,0.489799,water,0.326596,horse,0.061726,nothing,0.036858,elephant,0.012298
+978,4,0.402216,8,0.150867,0,0.10761,5,0.102082,9,0.037298
+979,standing,0.577826,eating,0.167829,kitchen,0.099435,wii,0.053432,living room,0.04344
+980,grass,0.708609,table,0.156882,wood,0.068269,skateboard,0.016994,surfboard,0.011188
+981,surfboard,0.652063,horse,0.177743,woman,0.051524,kite,0.038741,skateboard,0.028233
+982,no,0.610942,yes,0.356708,standing,0.020849,man,0.003033,none,0.001555
+983,frisbee,0.877635,nothing,0.043925,woman,0.030545,surfboard,0.014205,kite,0.009537
+984,left,0.606654,right,0.384297,standing,0.00279,baseball,0.002581,none,0.001494
+985,laptop,0.360304,none,0.322029,apple,0.137828,left,0.090567,water,0.043454
+986,5,0.23584,4,0.186656,1,0.176291,0,0.172713,8,0.051757
+987,elephant,0.998637,horse,0.001165,dog,7.2e-05,sheep,6.8e-05,sunny,2.9e-05
+988,skateboarding,0.998904,skateboard,0.000817,baseball,0.000103,standing,5.2e-05,surfing,5.2e-05
+989,hat,0.930602,skateboard,0.068174,surfboard,0.000514,nothing,0.00038,skateboarding,0.000102
+990,white,0.463088,black and white,0.2853,pink,0.081421,cat,0.072843,orange,0.046665
+991,hat,0.999473,snow,0.000342,nothing,0.000169,skateboard,1.3e-05,surfboard,1e-06
+992,blue,0.47414,white,0.144252,black and white,0.110224,silver,0.079702,purple,0.055696
+993,cake,0.725265,apple,0.10127,pizza,0.094394,table,0.029471,orange,0.023681
+994,skateboard,0.999094,skateboarding,0.000266,woman,0.000173,man,0.000122,hat,0.000101
+995,cake,0.566742,woman,0.127698,food,0.051394,surfboard,0.028272,nothing,0.025145
+996,brown,0.548845,white,0.1574,blue,0.079494,pink,0.069812,black,0.056868
+997,nothing,0.308843,hat,0.228618,horse,0.176317,man,0.069725,woman,0.037909
+998,snow,0.856036,surfboard,0.089676,skateboard,0.015252,nothing,0.010815,water,0.009143
+999,kite,0.918337,sunny,0.031317,grass,0.015655,frisbee,0.014706,water,0.005431

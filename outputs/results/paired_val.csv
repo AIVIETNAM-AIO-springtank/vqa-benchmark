@@ -1,0 +1,4 @@
+comparison,difference,low,high,interval_excludes_zero
+cnn_lstm - mlp,48.13,44.76,51.5,True
+vit_bert - cnn_lstm,2.67,-0.17,5.51,False
+vit_bert_attn - vit_bert,0.6,-1.99,3.15,False

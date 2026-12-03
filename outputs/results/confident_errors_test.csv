@@ -1,0 +1,21 @@
+row_id,question,answer,pred1,prob1,seen_image
+207,What is he doing?,snowboarding,skiing,0.9999,False
+347,What color is the train?,brown,yellow,0.99953,False
+360,What device is in the upper right?,phone,laptop,0.999515,False
+276,What animal is this?,elephant,giraffe,0.999033,False
+394,What material is the ground made of?,grass,wood,0.999018,False
+578,What sport is being played?,snowboarding,skiing,0.998715,False
+549,What is the woman holding?,phone,food,0.998312,True
+890,What animal is this?,sheep,giraffe,0.997638,False
+490,What does the girl have in her hand?,hat,horse,0.997297,False
+45,What color is the cup sitting on the shelf holding pens and pencils?,pink,silver,0.996452,True
+18,What color are the balls?,orange,purple,0.993519,True
+43,What is on the man's face?,nothing,horse,0.993037,True
+448,What position is the girl in?,standing,surfing,0.992531,False
+0,What animal is in background?,elephant,giraffe,0.992356,True
+421,What color is the truck?,orange,gray,0.991576,True
+547,What color is the truck?,silver,yellow,0.991039,True
+103,What is the person touching?,sheep,grass,0.990241,False
+28,Is it a man or a woman?,man,woman,0.986782,False
+228,What animal is this?,cat,elephant,0.986702,True
+366,What are the elephants standing in?,water,grass,0.984215,False

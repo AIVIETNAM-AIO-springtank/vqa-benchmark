@@ -1,0 +1,21 @@
+row_id,question,answer,pred1,prob1,seen_image
+530,What type of purple flower is next to the hydrant?,blue,yellow,0.999921,True
+948,What color is the bike?,orange,yellow,0.999536,True
+544,What animal is laying next to the dog?,giraffe,dog,0.99791,False
+977,What Wii game are they playing?,tennis,wii,0.997817,False
+571,What is the purpose of bringing cattle along with the rafts?,none,surfing,0.997617,True
+884,What color is the refrigerator?,silver,purple,0.997492,True
+774,What is the group of people holding in their hand?,surfboard,frisbee,0.996279,False
+109,What is the cats tail laying on?,table,laptop,0.995828,False
+182,What sport do these kids play?,baseball,frisbee,0.995222,True
+305,What is the gaming system called?,none,wii,0.993725,False
+237,What is the color of the bananas?,yellow,orange,0.992192,True
+968,What are the people playing?,frisbee,wii,0.991278,False
+221,How many seats are on the bus?,8,0,0.990817,True
+352,What is this kid playing with?,kite,frisbee,0.990609,False
+302,What color are the cats eyes?,green,white,0.990472,True
+954,What kind of fruit is in the photo?,none,orange,0.986855,False
+293,What kind of material is the court made from?,grass,wood,0.985668,False
+298,Which of these items would immediately stop working in a power outage?,phone,laptop,0.985388,False
+568,What is the color of the vase?,yellow,silver,0.983375,True
+28,Is there a rock near the giraffe?,no,yes,0.982295,True

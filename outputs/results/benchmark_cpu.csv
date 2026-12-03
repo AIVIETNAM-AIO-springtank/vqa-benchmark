@@ -1,0 +1,5 @@
+model,device,hardware,params_millions,checkpoint_mb,median_ms,p95_ms,runs
+mlp,cpu,"Intel64 Family 6 Model 151 Stepping 5, GenuineIntel",77.73,155.5,14.77,15.62,100
+cnn_lstm,cpu,"Intel64 Family 6 Model 151 Stepping 5, GenuineIntel",27.6,55.4,48.51,55.0,100
+vit_bert,cpu,"Intel64 Family 6 Model 151 Stepping 5, GenuineIntel",196.04,392.2,154.54,171.93,100
+vit_bert_attn,cpu,"Intel64 Family 6 Model 151 Stepping 5, GenuineIntel",197.88,395.9,153.22,189.17,100
