@@ -17,3 +17,15 @@ MODEL_DIR = ROOT / "outputs" / "models"
 SPLITS = ("train", "val", "test")
 EXPECTED_SIZES = {"train": 5000, "val": 1000, "test": 1000}
 IMG_SIZE = 224
+
+# Training rules shared by every model
+BATCH_SIZE = 32
+MAX_EPOCHS = 20
+PATIENCE = 5
+TFIDF_DIM = 1000
+WORD_MAX_LEN = 20
+BERT_MAX_LEN = 32
+BERT_NAME = "bert-base-uncased"
+VIT_NAME = "vit_base_patch16_224"
+RESNET_NAME = "resnet50"
+HIDDEN_DIM = 512
