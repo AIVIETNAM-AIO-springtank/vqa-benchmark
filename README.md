@@ -1,5 +1,7 @@
 # VQA benchmark: from MLP to ViT + BERT + Attention
 
+[![tests](https://github.com/AIVIETNAM-AIO-springtank/vqa-benchmark/actions/workflows/tests.yml/badge.svg)](https://github.com/AIVIETNAM-AIO-springtank/vqa-benchmark/actions/workflows/tests.yml)
+
 Visual question answering: given an image and a question, choose one of 70 answers.
 This project compares four models on the same VQAv2 subset, with the same split, seed,
 loss, stopping rule and metric.
@@ -187,7 +189,7 @@ pip install -r serving/requirements.txt httpx
 pytest -q
 ```
 
-Tests that need the dataset are skipped when it is absent.
+Tests that need the dataset are skipped when it is absent. GitHub Actions runs the others on every push.
 
 ## License
 
