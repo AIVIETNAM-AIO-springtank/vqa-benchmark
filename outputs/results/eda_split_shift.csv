@@ -1,0 +1,5 @@
+column,split,tv,random_mean,random_p95,p_value
+answer,val,0.106,0.115,0.133,0.8182
+answer,test,0.239,0.115,0.131,0.001
+question_type,val,0.115,0.122,0.141,0.7842
+question_type,test,0.184,0.123,0.141,0.001

@@ -1,0 +1,6 @@
+rule,val_v_acc,test_v_acc
+majority answer,2.4,1.27
+majority per question type,17.97,15.4
+exact question lookup,26.13,25.83
+"oracle, 70 main answers",98.37,98.2
+"oracle, 4027 annotator answers",98.37,98.2

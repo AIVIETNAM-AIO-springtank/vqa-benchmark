@@ -1,0 +1,21 @@
+check,value
+rows train/val/test,5000/1000/1000
+unique images,4417
+empty questions,0
+empty answers,0
+rows without 10 annotator answers,0
+main answer not given by any annotator,0
+main answer with < 3 votes,340
+"duplicate (image, question) groups",4
+duplicate groups across splits,2
+duplicate groups with conflicting answers,0
+val rows whose image is in train,469
+test rows whose image is in train,424
+main answers in train (distinct),70
+all annotator answers in train (distinct),4027
+test main answers outside train vocab,0
+images missing,0
+images corrupt,0
+images not RGB,16
+image width min-max,119-640
+image height min-max,133-640

@@ -1,0 +1,9 @@
+# torch / torchvision are preinstalled on Colab; install them separately on a local machine.
+numpy>=1.26
+pandas>=2.2
+pillow>=10.0
+matplotlib>=3.8
+scikit-learn>=1.4
+timm>=1.0
+transformers>=4.44
+pytest>=8.0

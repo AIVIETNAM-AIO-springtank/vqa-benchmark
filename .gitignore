@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data, weights, secrets
+data/
+*.zip
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+.env
+.env.*
+outputs/models/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
